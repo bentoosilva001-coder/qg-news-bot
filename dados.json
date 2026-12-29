@@ -1,590 +1,681 @@
 [
     {
-        "title": "As notícias da 1h",
-        "body": "As notícias na Rádio Observador. Aconteça o que acontecer.",
-        "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2487/",
+        "title": "Santander abre 50 vagas em programa gratuito de liderança feminina",
+        "body": "Santander W50 abre 50 vagas para executivas no Brasil, com formação online e seleção para etapa em Londres. Inscrições até 7 de janeiro de 2027.\nO post Santander abre 50 vagas em programa gratuito de liderança feminina apareceu primeiro em Catraca Livre.",
+        "url": "https://catracalivre.com.br/educacao/santander-abre-50-vagas-em-programa-gratuito-de-lideranca-feminina/",
+        "image": "https://catracalivre.com.br/i/JwbE9VJAJGRDKdNkDaM8dC8EEumGpbVUquAqTi98Nnc/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi9zYW50YW5kZXItZW1wcmVlbmRlZG9yaXNtby1mZW1pbmluby1jdXJzby1lbS1sb25kcmVzLmpwZw",
+        "data": "2026-12-28T14:35:20Z"
+    },
+    {
+        "title": "“Não há justificativa para a agressão dos EUA a Cuba”, diz Amorim",
+        "body": "Ex-chanceler e assessor especial de Lula diz que ofensiva de Trump é uma \"séria ameaça à paz\" no Caribe",
+        "url": "https://www.metropoles.com/brasil/nao-ha-justificativa-para-a-agressao-dos-eua-a-cuba-diz-amorim",
+        "image": "https://i.metroimg.com/vnx4JYmq3SRKFC1BflryWyHYlb2bBEWCKNY0Go7JjxQ/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/08/20131128/Celso-Amorim-3.jpg",
+        "data": "2026-12-28T14:32:56Z"
+    },
+    {
+        "title": "EUA atacaram Cuba. Quais as capacidades militares de Havana?",
+        "body": "Cuba \"praticamente não tem Marinha\", as suas defesas aéreas são \"fracas\" e os \"poucos\" amigos \"não estão numa posição de intervir\". \"É apenas uma sombra do que já foi\", dizem especialistas.",
+        "url": "https://observador.pt/2026/12/28/trump-justificou-ataque-a-cuba-com-acumulacao-de-armamento-quais-as-capacidades-militares-de-havana/",
+        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:3088:1739:nowe:0:102/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28140232/gettyimages-2268085729.jpg",
+        "data": "2026-12-28T14:31:38Z"
+    },
+    {
+        "title": "XPENG lança serviço robotáxi de Nível 4 na China",
+        "body": "O serviço XPENG YOYO chegou ao público em Guangzhou, na China, recorrendo a uma arquitetura de Inteligência Artificial (IA) baseada exclusivamente em visão, sem LiDAR ou mapas de alta definição. A XPENG anunciou a abertura ao público do seu serviço de robotáx…",
+        "url": "https://pplware.sapo.pt/motores/xpeng-lanca-servico-robotaxi-de-nivel-4-na-china/",
+        "image": "http://pplware.sapo.pt/wp-content/uploads/2026/12/xpeng-robotaxi-1.jpg",
+        "data": "2026-12-28T14:31:34Z"
+    },
+    {
+        "title": "O que está acontecendo em Cuba? Entenda ataque dos EUA",
+        "body": "O presidente americano, Donald Trump, afirmou nesta segunda-feira (28) que os Estados Unidos atacaram instalações militares e destruíram drones ofensivos na capital de Cuba, Havana, após um longo período de ameaças à liderança do país.\nANÁLISE: Ataque inicial…",
+        "url": "https://valor.globo.com/mundo/noticia/2026/12/28/o-que-esta-acontecendo-em-cuba.ghtml",
+        "image": "https://s2-valor.glbimg.com/VgCIwNS3xI3U4Ds34m32YVa3Wuc=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/T/w/ecDcXCQ76trKB3OxFM7A/ap26362455854341.jpg",
+        "data": "2026-12-28T14:30:39Z"
+    },
+    {
+        "title": "Taxas dos DIs sobem em sintonia com avanço do dólar ante o real",
+        "body": "Presidente dos EUA, Donald Trump, afirmou que o país atacou instalações militares e destruiu ​armas em Havana, capital de Cuba\nThe post Taxas dos DIs sobem em sintonia com avanço do dólar ante o real appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/mercados/taxas-dos-dis-sobem-em-sintonia-com-avanco-do-dolar-ante-o-real/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/04/juros.png",
+        "data": "2026-12-28T14:30:31Z"
+    },
+    {
+        "title": "Relatório secreto revela que Força Aérea dos EUA não estava preparada para a guerra contra o Irão",
+        "body": "Um relatório confidencial de 80 páginas, elaborado a pedido da própria Força Aérea dos Estados Unidos, identificou graves falhas de preparação durante a campanha militar contra o Irão. O documento conclui que as forças norte-americanas enfrentaram dificuldade…",
+        "url": "https://canalalentejo.sapo.pt/relatorio-secreto-revela-que-forca-aerea-dos-eua-nao-estava-preparada-para-a-guerra-contra-o-irao/",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A2FK%2BoWZHoTwI9s7BxwteQnSaOlzBH%2BPToJdzcG9c39pDEMiws7tqVUJbPzuwBa3Jx6xBY9zNhrr8CeBfOmRIYmK%2BtsfWUtCfdkGNlNO6BBlTIFFmUyRbZwpgd6VhQPVKuwFQjTB5Vi4V4fEY%2FHS%2FiYex9g6UsQhB%2Fk6CapO%2BcCNUJ23jnPgE00V8M6wJfUkBU%2BZBTRh9BwS3ThTsRwHirxOfFD8CsN3VN890n0gvC4FT8tOqcjfyKeojV4PiiuY5",
+        "data": "2026-12-28T14:30:00Z"
+    },
+    {
+        "title": "Mais de 30 cristãos decapitados em Niassa nos últimos dias",
+        "body": "Três incursões armadas em dezembro no distrito de Nipepe mataram pelo menos 32 pessoas e forçaram mais de 6.000 a fugir. Roma promete manter empenho \"no combate ao terrorismo em África\".",
+        "url": "https://observador.pt/2026/12/28/mais-de-30-cristaos-foram-decapitados-em-niassa-nos-ultimos-dias-italia-condena-ato-barbaro-ataque-jihadista/",
+        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:2000:1125:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/28140635/48335209.jpg",
+        "data": "2026-12-28T14:29:43Z"
+    },
+    {
+        "title": "Moçambique. Itália condena ataques a cristãos",
+        "body": "Três incursões armadas em dezembro no distrito de Nipepe mataram pelo menos 32 pessoas e forçaram mais de 6.000 a fugir. Roma promete manter empenho \"no combate ao terrorismo em África\".",
+        "url": "https://sapo.pt/artigo/mocambique-italia-condena-ataques-a-cristaos-6b327285425707e5ab034ae1",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3ApVElF7cwNpEhaxyzh%2Bu6xAo2YXg2Vxw5ygMCXpJ4BnaUlALWAszvSnq%2F7F4ISLaYvOl0ExXDmK24sUF40g9WlDneRcanbpaoU5aX77tTD2IYCfw3%2FlkiN5E5HS3LtSAR",
+        "data": "2026-12-28T14:29:43Z"
+    },
+    {
+        "title": "Honor lança dobrável com 42% mais bateria que iPhone Duo, chegando a 7.000mAh",
+        "body": "Conheça o novo smartphone dobrável Honor com bateria de até 7.000mAh, superando o iPhone Duo e prometendo mais autonomia.\nO post Honor lança dobrável com 42% mais bateria que iPhone Duo, chegando a 7.000mAh apareceu primeiro em Blog do Edivaldo - Informações …",
+        "url": "https://www.edivaldobrito.com.br/honor-lanca-dobravel-com-42-mais-bateria-que-iphone-duo-chegando-a-7-000mah/",
+        "image": "https://www.edivaldobrito.com.br/wp-content/uploads/2026/12/honor-lanca-dobravel-com-42-mais-bateria-que-iphone-duo-chegando-a-7000mah.webp",
+        "data": "2026-12-28T14:29:37Z"
+    },
+    {
+        "title": "Cuba: CGTP-IN convoca protesto para quarta-feira contra ataque dos EUA",
+        "body": "A CGTP-IN convocou para quarta-feira um protesto junto à embaixada dos Estados Unidos, contra o ataque norte-americano a Cuba, exigindo uma condenação do Governo português e o fim imediato das agressões militares, anunciou hoje a central sindical.",
+        "url": "https://executivedigest.sapo.pt/cuba-cgtp-in-convoca-protesto-para-quarta-feira-contra-ataque-dos-eua/",
+        "image": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/11/generica-lusa-claro-conflitos-manif-03.jpg",
+        "data": "2026-12-28T14:29:32Z"
+    },
+    {
+        "title": "Não está claro se programa de drones de Cuba ameaça os EUA, dizem especialistas",
+        "body": "Governo Trump usou o programa de drones e mísseis da ilha para justificar o ataque militar, mas a capacidade real desse arsenal é desconhecida\nThe post Não está claro se programa de drones de Cuba ameaça os EUA, dizem especialistas appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/business/global/nao-esta-claro-se-programa-de-drones-de-cuba-ameaca-os-eua-dizem-especialistas/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-28T130718Z_522093175_RC2YGPA4O4FS_RTRMADP_3_CUBA-CRISIS-USA-REACTIONS.jpg",
+        "data": "2026-12-28T14:28:37Z"
+    },
+    {
+        "title": "Cuba rompe relações diplomáticas com os Estados Unidos e ordena a saída dos diplomatas norte-americanos",
+        "body": "O ministro dos Negócios Estrangeiros de Cuba, Bruno Rodríguez Parrilla, anunciou esta segunda-feira a rutura das relações diplomáticas com os Estados Unidos, na sequência do ataque militar norte-americano contra Havana. O Governo cubano decidiu também suspend…",
+        "url": "https://24noticias.sapo.pt/atualidade/artigos/cuba-rompe-relacoes-diplomaticas-com-os-estados-unidos-e-ordena-a-saida-dos-diplomatas-norte-americanos",
+        "image": "https://assets.daaam.app/file/b2abdcc3af83412fa9107f41a57309f3.webp",
+        "data": "2026-12-28T14:27:27Z"
+    },
+    {
+        "title": "Moraes nega visita de Silas Malafaia a Bolsonaro, mas autoriza a de padre",
+        "body": "Moraes considerou que a visita de Malafaia a Bolsonaro tem finalidade político-partidária. Já o padre Paulo Marcelo teve pedido aceito",
+        "url": "https://www.metropoles.com/colunas/manoela-alcantara/moraes-nega-visita-de-silas-malafaia-a-bolsonaro-mas-autoriza-a-de-padre",
+        "image": "https://i.metroimg.com/xJsKB3z--sHj7Cv5hWyhs1SPMagYGjigWyt-CbS15yg/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/03/image-13.jpg",
+        "data": "2026-12-28T14:26:51Z"
+    },
+    {
+        "title": "OPINANDO: Da fortuna à insolvência – A outra face do desporto profissional",
+        "body": "Formamos atletas para vencerem no desporto, mas quem os prepara para vencerem na vida? Há cerca de uma década e meia que venho alertando para esta realidade. Durante todos estes anos, muitos daqueles que conheciam perfeitamente a dimensão do problema preferir…",
+        "url": "https://sapo.pt/artigo/opinando-da-fortuna-a-insolvencia-a-outra-face-do-desporto-profissional-6b32753fa27590ca0e19b748",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AL8xrXE%2Br6a3oyJrYhPTChdIAeysq3EQyvJYqaSDLC9OwBJZcJt1QCwqughTOFPIBnN%2F77ywV6cO17Q3e5XC%2BD4ix8J8rlqI5EfJmTJr%2BkT%2FKVnQzi1QuK%2BXFO1qHs7XQr%2FX6o7VKKL3VOnVk6LmCd%2FZc3y6ZOvrJdO7SkTys%2FKM%3D",
+        "data": "2026-12-28T14:26:36Z"
+    },
+    {
+        "title": "Pesquisa Nexus mostra que 49% dos brasileiros considera economia ruim ou péssima sob Lula",
+        "body": "A Nexus realizou 2.006 entrevistas presenciais, com amostra nacional representativa da população brasileira a partir de 16 anos",
+        "url": "https://veja.abril.com.br/brasil/pesquisa-nexus-mostra-que-49-dos-brasileiros-considera-economia-ruim-ou-pessima-sob-lula/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/36057106-high.jpg.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T14:25:35Z"
+    },
+    {
+        "title": "Polícia da Índia prende casal após onda de ataques cibernéticos a bancos",
+        "body": "A polícia indiana realizou prisões relacionadas a um ataque cibernético ao Bank of Maharashtra, instituição estatal. O caso é um dos vários incidentes de segurança cibernética ocorridos recentemente em bancos do país, evidenciando os desafios de proteger o si…",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/28/policia-da-india-prende-casal-apos-onda-de-ataques-ciberneticos-a-bancos.ghtml",
+        "image": "https://s2-valor.glbimg.com/Gfui-HAW5ypZIswGirY_dolG5Uw=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2020/H/d/DDvKeCQD6EL8YtD76tGw/cash-3829601-1920.jpg",
+        "data": "2026-12-28T14:25:34Z"
+    },
+    {
+        "title": "Cuba é mais do que o alvo escolhido por Trump",
+        "body": "Ilha que formou médicos para o mundo é bombardeada sem aval do Congresso dos EUA, a seis dias da posse da nova legislatura",
+        "url": "https://www.metropoles.com/colunas/matheus-leitao/cuba-e-mais-do-que-o-alvo-escolhido-por-trump",
+        "image": "https://i.metroimg.com/hDg0ZdMLgcY3LuuYNOb8WsaN_GGI5_NkiOLtxYf-OL0/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/5492789294_7fd656c6bc_o.jpg",
+        "data": "2026-12-28T14:25:12Z"
+    },
+    {
+        "title": "O que se sabe sobre o ataque dos EUA a Cuba",
+        "body": "Caças F-35 bombardearam uma instalação militar e um estaleiro naval em Havana. Governo Trump diz que ação mirou programa de drones e mísseis da ilha. Regime cubano classifica pretexto para o ataque como \"falso\".",
+        "url": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-ataque-dos-eua-a-cuba/a-80305861",
+        "image": "https://static.dw.com/image/80307092_804.jpg",
+        "data": "2026-12-28T14:25:00Z"
+    },
+    {
+        "title": "Anthropic monitorou computadores de usuários do Claude sem aviso e desativa ferramenta após polêmica",
+        "body": "Módulo de verificação era capaz de consultar informações de hardware, configurações de segurança e até interações com teclado e mouse",
+        "url": "https://www.hardware.com.br/tecnologia/anthropic-monitorou-usuarios-do-claude/",
+        "image": "https://www.hardware.com.br/wp-content/uploads/2026/11/Falsas-extensoes-do-Claude-Code-espalham-malware-em-centenas-de-repositorios-do-GitHub-1200x900.jpg",
+        "data": "2026-12-28T14:23:12Z"
+    },
+    {
+        "title": "Justiça autoriza polícia a usar armas de agentes delatados por Gritzbach",
+        "body": "Armamentos pertenciam a delegado e investigador delatados por Vinícius Gritzbach, morto a tiros no Aeroporto de Guarulhos em 2024",
+        "url": "https://www.metropoles.com/sao-paulo/justica-autoriza-policia-a-usar-armas-de-agentes-delatados-por-gritzbach",
+        "image": "https://i.metroimg.com/vzR__SJycBPeHN9HvHmIXop3JGT4w5fNUeEWI6OncTo/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/06/abre-gritz.png",
+        "data": "2026-12-28T14:22:10Z"
+    },
+    {
+        "title": "Cuba rompe relações com os EUA e pede reunião da Assembleia Geral da ONU",
+        "body": "Chanceler de Cuba, Bruno Rodríguez, condenou ofensiva norte-americana, acusou Washington de ameaçar a população civil e pediu mobilização",
+        "url": "https://www.metropoles.com/mundo/cuba-rompe-relacoes-com-os-eua-e-pede-reuniao-da-assembleia-geral-da-onu",
+        "image": "https://i.metroimg.com/6CroR6m-lP8xjkVATv82_xFZBblqLKN82n7xVH9OiQU/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2025/10/22171305/Bruno-Rodriguez-Parrilla.jpg",
+        "data": "2026-12-28T14:19:47Z"
+    },
+    {
+        "title": "Da sala de aula ao metrô: o que mudou em São Paulo em quatro anos",
+        "body": "Governo de São Paulo amplia oportunidades da escola ao emprego, tira do papel obras históricas e bate recordes em saúde, saneamento e segurança",
+        "url": "https://www.metropoles.com/conteudo-especial/sao-paulo-quatro-anos",
+        "image": "https://i.metroimg.com/0vL1vbvvUbSC-lwW6aGiX78daC5ClQX5xj-_1dX83Dw/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/11/complex-aerial-view-city-1.jpg",
+        "data": "2026-12-28T14:19:31Z"
+    },
+    {
+        "title": "Lula foi aplaudido de pé no último G20 nos Estados Unidos?",
+        "body": "Publicações nas redes sociais alegam mostrar o Presidente do Brasil a ser aplaudido de pé no último G20, nos EUA. As imagens são reais, mas foram gravadas em julho de 2024, no Rio de Janeiro.",
+        "url": "https://observador.pt/factchecks/fact-check-lula-da-silva-foi-aplaudido-de-pe-no-ultimo-g20-nos-estados-unidos/",
+        "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
+        "data": "2026-12-28T14:18:25Z"
+    },
+    {
+        "title": "O ataque dos EUA a Cuba fere o direito internacional? Entenda",
+        "body": "Ofensiva americana gera condenação internacional e expõe violações a regras da Carta da ONU",
+        "url": "https://veja.abril.com.br/mundo/o-ataque-dos-eua-a-cuba-fere-o-direito-internacional-entenda/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2025/12/AFP__20251223__88XN9ZP__v1__HighRes__UnUsDiplomacyVenezuela.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T14:17:50Z"
+    },
+    {
+        "title": "Filho de Carlos Alberto não esperava fim de A Praça é Nossa",
+        "body": "Marcelo de Nóbrega se emocionou ao contar como recebeu a notícia do encerramento do humorístico e revelou planos para dar continuidade ao projeto",
+        "url": "https://gente.ig.com.br/tvenovela/2026-12-28/filho-de-carlos-alberto-nao-esperava-fim-de-a-praca-e-nossa.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/9c/09/3s/9c093sd3zkhhb7zv1io8fjrcy.jpg",
+        "data": "2026-12-28T14:17:14Z"
+    },
+    {
+        "title": "Novela sobre o futuro de Félix Torres no Corinthians ganha um novo capítulo",
+        "body": "Zagueiro tinha negociações com o Tijuana, do México, mas não deve assinar com o clube",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/novela-sobre-o-futuro-de-felix-torres-no-corinthians-ganha-um-novo-capitulo.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/eh/m1/wm/ehm1wmyhwk0awul9sxo3wgx37.jpg",
+        "data": "2026-12-28T14:17:02Z"
+    },
+    {
+        "title": "Seedorf encontrou Corinthians \"desconectado\" quando assumiu o time",
+        "body": "Treinador diz como recuperou a confiança do elenco para evitar a queda e afirma que combate ao racismo também motivou seu retorno aos gramados",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/seedorf-encontrou-corinthians--desconectado--quando-assumiu-o-time.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/38/39/c8/3839c8dzr7nsw5fim30yn87zi.jpg",
+        "data": "2026-12-28T14:16:52Z"
+    },
+    {
+        "title": "14h. Cuba. Governo português já reagiu",
+        "body": "Ministério dos Negócios Estrangeiros afirma, em comunicado na rede social X, que está a acompanhar com \"séria preocupação\" o caso. A União Europeia continua em silêncio.",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-14h-2577/",
         "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-        "data": "2026-12-28T01:13:14Z"
+        "data": "2026-12-28T14:15:08Z"
     },
     {
-        "title": "El Niño no verão: como proteger seu carro das chuvas",
-        "body": "Previsão de um fenômeno muito forte durante o verão de 2026/2027 reforça a importância da prevenção contra alagamentos, granizo e outros eventos meteorológicos.",
-        "url": "https://www.terra.com.br/mobilidade/el-nino-no-verao-como-proteger-seu-carro-das-chuvas,2228d5afb8247ecf4ddacf0a083fac1e3du9j226.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/794063348-granizo-seguro-automotivo-el-nino-eventos-climaticos-allianz-seguros-chuvas-intensas.jpg",
-        "data": "2026-12-28T01:11:59Z"
+        "title": "Ibovespa recua após ataque dos EUA a Cuba; dólar sobe nesta segunda-feira",
+        "body": "Além do cenário internacional, investidores acompanham as expectativas para inflação e PIB no Brasil e as perspectivas para a política fiscal",
+        "url": "https://veja.abril.com.br/economia/ibovespa-recua-apos-ataque-dos-eua-a-cuba-dolar-sobe-nesta-segunda-feira/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/01/000_39FM3C7.jpg.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T14:14:41Z"
     },
     {
-        "title": "Nikolas Ferreira critica ativismo LGBT após caso em banheiro feminino no CE",
-        "body": "Ele usou o caso de Fortaleza (CE), no qual uma mulher de 28 anos foi detida em flagrante, suspeita de transfobia contra uma travesti",
-        "url": "https://www.metropoles.com/minas-gerais/nikolas-ferreira-critica-ativismo-lgbt-apos-caso-em-banheiro-feminino-no-ce",
-        "image": "https://i.metroimg.com/Cv1Xu6m3LWKyGE-mkzc7D-rOH3JDPE4SmtshyOBGOL0/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/whatsapp-image-2026-12-27-at-22-02-02-3x2-1.jpg",
-        "data": "2026-12-28T01:07:29Z"
+        "title": "Edinho Silva: ataque dos EUA a Cuba e exige resposta da comunidade internacional",
+        "body": "Presidente do PT defendeu que a América Latina e o Caribe permaneçam como uma região de paz\nThe post Edinho Silva: ataque dos EUA a Cuba e exige resposta da comunidade internacional appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/politica/edinho-silva-ataque-dos-eua-a-cuba-e-exige-resposta-da-comunidade-internacional/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/edinho-silva.jpg",
+        "data": "2026-12-28T14:14:26Z"
     },
     {
-        "title": "Trump chama Fed, banco central dos EUA, de “maior e mais perigoso inimigo”",
-        "body": "Autoridade monetária elevou os juros para até 4,25% ao ano em dezembro; presidente norte-americano indicou o atual presidente da instituição",
-        "url": "https://www.metropoles.com/mundo/trump-chama-fed-banco-central-dos-eua-de-maior-e-mais-perigoso-inimigo",
-        "image": "https://i.metroimg.com/kZa7AGQHbicB13PMZkBior0_strrnLIOzfop-VJ8ziQ/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/trump-casa-branca.jpg",
-        "data": "2026-12-28T00:53:04Z"
+        "title": "Diáspora cubana celebra em Miami ataque de Trump a Cuba",
+        "body": "Centenas de exilados cubanos e descendentes saem às ruas para celebrar o ataque dos EUA a base militar em Havana.",
+        "url": "https://www.dw.com/pt-br/di%C3%A1spora-cubana-celebra-em-miami-ataque-de-trump-a-cuba/a-80307514",
+        "image": "https://static.dw.com/image/80305160_804.jpg",
+        "data": "2026-12-28T14:13:00Z"
     },
     {
-        "title": "Filhas de Neymar, Mavie e Helena combinam looks e brincam com a caçula, Mel; grávida, Bruna Biancardi pode dar à luz a qualquer momento 4ª filha do jogador",
-        "body": "Neymar e Bruna Biancardi estão à espera da chegada de Mariah, a terceira filha do casal. Saiba mais!",
-        "url": "https://www.purepeople.com.br/noticia/filhas-de-neymar-mavie-e-helena-combinam-looks-e-brincam-com-a-cacula-mel-bruna-biancardi-esta-prestes-a-dar-a-luz-outra-menina_a427976/1",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/863156266-2ed7d639e1b350be-1400x823-2.jpg",
-        "data": "2026-12-28T00:51:47Z"
+        "title": "Lula e novo chefe do Itamaraty conversaram antes de declaração sobre ataque dos EUA a Cuba",
+        "body": "Petista procurou assimilar o que ocorreu em Cuba para chegar ao tom mais adequado para a nota do governo brasileiro sobre a ofensiva norte-americana",
+        "url": "https://veja.abril.com.br/politica/lula-e-novo-chefe-do-itamaraty-conversaram-antes-de-declaracao-sobre-ataque-dos-eua-a-cuba/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/youtube-luiz-inacio-lula-da-silva.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T14:12:18Z"
     },
     {
-        "title": "Nikolas defende mulher presa por transfobia: \"Só se sentiu constrangida\"",
-        "body": "Ao comentar o caso, Nikolas relembrou quando usou peruca na Câmara e questionou a reação das mulheres diante do debate",
-        "url": "https://www.metropoles.com/brasil/nikolas-defende-mulher-presa-por-transfobia-so-se-sentiu-constrangida",
-        "image": "https://i.metroimg.com/V-9vGuc_nTW3v6igCFGbM8pbZdgVVoVrZ3yhctvif2A/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/09/nikolas-ferreira-fundo-preto.jpg",
-        "data": "2026-12-28T00:48:14Z"
+        "title": "ETFs de ouro: negociação dobra e atinge volume médio diário de R$ 80,5 milhões",
+        "body": "No mês de dezembro, a oferta de ETFs de ouro na B3 foi ampliada com a chegada do DORO11, do Banco do Brasil\nThe post ETFs de ouro: negociação dobra e atinge volume médio diário de R$ 80,5 milhões appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/onde-investir/etfs-de-ouro-negociacao-dobra-e-atinge-volume-medio-diario-de-r-805-milhoes/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/radar40.png",
+        "data": "2026-12-28T14:12:16Z"
     },
     {
-        "title": "Professor de química é eleito presidente da Sérvia, indicam projeções",
-        "body": "Impulsionado pelo movimento estudantil, Saičić lidera projeções e pode encerrar 14 anos de domínio da direita de Vučić",
-        "url": "https://www.metropoles.com/mundo/professor-de-quimica-e-eleito-presidente-da-servia-indicam-projecoes",
-        "image": "https://i.metroimg.com/iNmzuLzZdCBkessk__FXau8MiycGyUPvMGjP3XncaPo/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/radomir-saicic.jpg",
-        "data": "2026-12-28T00:31:26Z"
+        "title": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
+        "body": "Republicano criticou projeto de lei destinado ‌a impedir o acesso da China a chips avançados de IA\nThe post Trump se refere a Taiwan como parte da China em publicação nas redes sociais appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/mundo/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/2026-11-20T192528Z_130355272_RC2UROA3K99Q_RTRMADP_3_USA-TRUMP.jpg",
+        "data": "2026-12-28T14:11:06Z"
     },
     {
-        "title": "Seguro tem razão. E agora?",
-        "body": "Seguro tem razão, essencialmente, porque perante um conflito institucional importa dissipar dúvidas, e só o Tribunal Constitucional pode fazê-lo com autoridade jurídica",
-        "url": "https://observador.pt/opiniao/seguro-tem-razao-e-agora/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:2660:2660:nowe:0:443/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/05/04170557/paulo-trigo-pereira.jpg",
-        "data": "2026-12-28T00:21:35Z"
+        "title": "Atlético-MG tem prazo para resolver situação de Alan Franco",
+        "body": "O interesse do Boca Juniors em Alan Franco coloca o Atlético-MG diante de uma decisão contratual importante para 2027",
+        "url": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/atletico-mg-tem-prazo-para-resolver-situacao-de-alan-franco.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/ct/se/61/ctse61s53e10rcmm7hsfba441.jpg",
+        "data": "2026-12-28T14:11:00Z"
     },
     {
-        "title": "O Apocalipse segundo Jean Monnet",
-        "body": "A União tem prazo de validade, e curto. O declínio dura apenas enquanto houver quem o pague, e a nomenklatura já sufocou quem cria riqueza. O exit não é heresia, mas o passo lógico.",
-        "url": "https://observador.pt/opiniao/o-apocalipse-segundo-jean-monnet/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:2560:2560:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/06115156/P0.Profile_photo_joao_1-copy-scaled.jpg",
-        "data": "2026-12-28T00:20:08Z"
+        "title": "Arsenal de papel: o tamanho da força militar de Cuba que Trump descreve como ‘ameaça’",
+        "body": "Ataque dos EUA sob a justificativa de neutralizar drones cubanos expõe abismo entre o discurso bélico da Casa Branca e o sucateado complexo militar da ilha",
+        "url": "https://veja.abril.com.br/mundo/arsenal-de-papel-o-tamanho-da-forca-militar-de-cuba-que-trump-descreve-como-ameaca/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/HanBNB_WkAA77Ei.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T14:10:40Z"
     },
     {
-        "title": "A família é para abater: a cultura parlamentar",
-        "body": "A escola fez implodir a solidariedade familiar, em rigor a solidariedade humana, ao ensinar crianças e adolescentes a reivindicar direitos esvaziando-lhes as consciências do dever da reciprocidade.",
-        "url": "https://observador.pt/opiniao/a-familia-e-para-abater-a-cultura-parlamentar-introspecao-de-natal/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:563:563:nowe:0:47/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/23081627/FotoGabrielMitha-2.jpg",
-        "data": "2026-12-28T00:14:38Z"
+        "title": "Retrospectiva 2026: Corinthians vai de título a crise e briga contra o Z4",
+        "body": "Ano do Timão, que começou com taça da Supercopa, teve duas trocas de técnicos, drama financeiro e luta para não ser rebaixado.",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/retrospectiva-2026--corinthians-vai-de-titulo-a-crise-e-briga-contra-o-z4.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/37/wh/ft/37whftg2fw5u4wv1z5xrf5gtv.jpg",
+        "data": "2026-12-28T14:10:01Z"
     },
     {
-        "title": "Da transformação de um país em ruínas",
-        "body": ".Posso afiançar que, depois do 3 de Janeiro de 2026, e muito longe do sobressalto daquela madrugada, a Venezuela vive um marco histórico e uma narrativa que ambiciona sustentar-se por décadas",
-        "url": "https://observador.pt/opiniao/da-transformacao-de-um-pais-em-ruinas-em-todos-os-sentidos-ao-renascer-de-todos-os-setores-a-nova-economia-protegida-pelos-estados-unidos/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:1170:1170:nowe:0:88/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/03/10212903/img-5598.jpeg",
-        "data": "2026-12-28T00:12:18Z"
+        "title": "Google implementa salvaguardas no Gemini para reduzir riscos à criptografia",
+        "body": "Google DeepMind, da Alphabet, informou ontem que começou a implementar salvaguardas em seus modelos mais recentes do Gemini, Carbon e Neon, para impedir o uso da ferramenta na quebra de sistemas criptográficos amplamente utilizados.\n\nO Google DeepMind, labora…",
+        "url": "https://valor.globo.com/empresas/noticia/2026/12/28/google-implementa-salvaguardas-no-gemini-para-reduzir-riscos-criptografia.ghtml",
+        "image": "https://s2-valor.glbimg.com/BI7KlpivH_GRV5Izd2HKiJcp0ys=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/c/Y/AvqKPBRwii89LjMS7Fyg/478112101.jpg",
+        "data": "2026-12-28T14:05:04Z"
     },
     {
-        "title": "Governo atribuí 15,6 milhões de euros a 39 municípios que investiram em energia renovável",
-        "body": "Trinta e nove municípios vão receber 15,6 milhões de euros como compensação por instalarem infraestruturas de produção de energia a partir de fontes renováveis e de armazenamento de eletricidade, anunciou õntem o Ministério do Ambiente e Energia.",
-        "url": "https://sapo.pt/artigo/governo-atribui-15-6-milhoes-de-euros-a-39-municipios-que-investiram-em-energia-renovavel-6b31aba24ecad1b7e5aeb84c",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A5L%2FkL4prs4PLYdwfwhXrRmvpatU3nobpCxchrlwWnkqrxTF7oGUHAn8uXGL08zX1CmK7m4tfeJAeumgDzDTXT8tG3mcidRGPAtu2MyVJgpKOggURc5AVHiQSvh7qXV5aUSieMc03zQTG5HSmgJr9ICLhYBsw7vNZdrlZY%2FCCwFg%3D",
-        "data": "2026-12-28T00:12:00Z"
+        "title": "Professor apoiado por estudantes vence eleição presidencial na Sérvia",
+        "body": "Estreante na política, Radomir Saicic conseguiu 85% dos votos em pleito, consolidando avanço de movimento estudantil sobre nacionalistas que dominavam política do país dos Bálcãs.",
+        "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-28/professor-apoiado-por-estudantes-vence-eleicao-presidencial-na-servia.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/bf/tw/8n/bftw8ncobv21c554lr1h5tsde.jpg",
+        "data": "2026-12-28T14:03:34Z"
     },
     {
-        "title": "A Torre de Babel e o fim da poesia",
-        "body": "Se Homero é poeta, se as artes gregas marcaram o Ocidente indelevelmente, o grande livro romanesco é a Bíblia.",
-        "url": "https://observador.pt/opiniao/a-torre-de-babel-e-o-fim-da-poesia/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:467:467:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2024/05/08145002/captura-de-ecra-2024-05-08-144606.jpg",
-        "data": "2026-12-28T00:11:09Z"
+        "title": "Apple iPad mini x Xiaomi Pad Mini 8: compactos, potentes para acompanhar você",
+        "body": "O Apple iPad mini e o Xiaomi Pad Mini 8 protagonizam uma disputa com propostas que combinam portabilidade e recursos avançados, os dois modelos se destacam pela potência, qualidade de imagem, duração da bateria e experiência de uso\nO post Apple iPad mini x Xi…",
+        "url": "https://olhardigital.com.br/2026/12/28/reviews/apple-ipad-mini-x-xiaomi-pad-mini-8/",
+        "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Produtos-e-Reviews-Apple-iPad-mini-x-Xiaomi-Pad-Mini-8.jpg",
+        "data": "2026-12-28T14:03:11Z"
     },
     {
-        "title": "00h. Trump diz que EUA têm oportunidade de libertar Cuba",
-        "body": "Donald Trump justifica posição com a ameaça que diz que Cuba representa, aponta para existência de drones e mísseis. Ainda, ciberataque à Vodafone do Reino Unido não afetou clientes portugueses.",
-        "url": "https://observador.pt/programas/noticiario/as-noticias-das-00h-2506/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-        "data": "2026-12-28T00:09:51Z"
+        "title": "Testes de ADN prometem dietas personalizadas, mas levantam dúvidas sobre a sua fiabilidade científica",
+        "body": "Uma análise de 104 empresas de testes genéticos em mais de 30 países identificou falta de transparência sobre os genes utilizados para recomendar alterações alimentares. Os investigadores alertam também para riscos relacionados com a privacidade dos dados e a…",
+        "url": "https://greensavers.sapo.pt/testes-de-adn-prometem-dietas-personalizadas-mas-levantam-duvidas-sobre-a-sua-fiabilidade-cientifica/",
+        "image": "https://greensavers.sapo.pt/wp-content/uploads/2026/12/Imagem-3-1024x556.jpg",
+        "data": "2026-12-28T14:02:25Z"
     },
     {
-        "title": "Cuba é dos cubanos",
-        "body": "Afinal, quem decide o destino de Cuba? Os cubanos ou os Estados Unidos? Antes de respondermos, devemos lembrar-nos que ainda ninguém consultou os primeiros.",
-        "url": "https://observador.pt/opiniao/cuba-farta-de-libertadores/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:596:596:nowe:0:112/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/27181014/JMM_Mensa.jpg",
-        "data": "2026-12-28T00:08:40Z"
+        "title": "Cuba rompe relações diplomáticas com os EUA",
+        "body": "Declaração foi feita ao início da tarde pelo ministro dos Negócios Estrangeiros de Cuba, na sequência do ataque dos EUA ao país.",
+        "url": "https://jornaleconomico.sapo.pt/noticias/cuba-rompe-relacoes-diplomaticas-com-os-eua/",
+        "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2017/02/022_Tomas-Munita_The-New-York-Times.jpg",
+        "data": "2026-12-28T14:02:03Z"
     },
     {
-        "title": "Autor indígena Cauã Borari quer dedicar um ano à escrita do livro Kuhxí",
-        "body": "O livro Kuhxí, uma obra de ficção indígena criada por Cauã Borari, é resultado de dez anos de desenvolvimento",
-        "url": "https://www.terra.com.br/noticias/autor-indigena-caua-borari-quer-dedicar-um-ano-a-escrita-do-livro-kuhxi,5d878f697e39b67b83eac88ff6632e064x1q77xa.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/37759428-clipboard-28.jpeg",
-        "data": "2026-12-28T00:08:39Z"
+        "title": "Fachin, o coelho e a ideia fixa: promete uma sinfonia, mas só entrega polca",
+        "body": "Presidente do STF se mostra, digamos, distraído com elementos que evidenciam que Mendonça tem de deixar caso Master. Vira aposta na nulidade",
+        "url": "https://www.metropoles.com/colunas/reinaldo-azevedo/fachin-o-coelho-e-a-ideia-fixa-promete-uma-sinfonia-mas-so-entrega-polca",
+        "image": "https://i.metroimg.com/Bm4dUNdrAJ8tFoPSnnUwhypIFf5aN-xAmKWx1_7yMMw/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/coelho-toca-piano.jpg",
+        "data": "2026-12-28T14:01:14Z"
     },
     {
-        "title": "A Europa quer ganhar tempo. Os trabalhadores da Mercedes já sabem quanto custa",
-        "body": "Na tentativa de pôr nas estradas carros cada vez mais limpos, estamos a deixar lá ficar, durante mais tempo, os mais antigos e poluentes.",
-        "url": "https://jornaleconomico.sapo.pt/noticias/quanto-custa-ganhar-tempo/",
-        "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2026/12/Roberto_Gaspar_WEB.png",
-        "data": "2026-12-28T00:08:00Z"
+        "title": "Explicador. Trump acredita na paz, Putin insiste na vitória e Zelensky recusa ceder: por que razão a guerra na Ucrânia dificilmente terminará em 2027?",
+        "body": "Apesar dos esforços diplomáticos de Washington, os objetivos incompatíveis de Moscovo e Kiev, a evolução no campo de batalha e a capacidade de ambos os países para continuar a financiar o conflito deixam poucas perspetivas de paz",
+        "url": "https://executivedigest.sapo.pt/explicador-trump-acredita-na-paz-putin-insiste-na-vitoria-e-zelensky-recusa-ceder-por-que-razao-a-guerra-na-ucrania-dificilmente-terminara-em-2027/",
+        "image": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/11/ucrania-militares.png",
+        "data": "2026-12-28T14:00:32Z"
     },
     {
-        "title": "D. Duarte: cinquenta anos ao serviço de Portugal",
-        "body": "Há cinquenta anos que D. Duarte serve Portugal sem nunca ter ocupado o trono. É tempo de a Pátria reconhecer, em vida, o homem e de devolver aos portugueses o debate sobre a forma de regime.",
-        "url": "https://observador.pt/opiniao/d-duarte-de-braganca-cinquenta-anos-ao-servico-de-portugal/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:467:467:nowe:0:14/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2025/07/27204118/berto-png.jpg",
-        "data": "2026-12-28T00:07:45Z"
+        "title": "“Não conseguiríamos ficar na China sem a relação com a Geely”, admite chefe da Volvo; vendas da marca por lá caíram 40% no trimestre",
+        "body": "“Não conseguiríamos ficar na China sem a relação com a Geely.” A frase é de Håkan Samuelsson, presidente mundial da Volvo, em entrevista à revista americana Fortune.",
+        "url": "https://www.noticiasautomotivas.com.br/volvo-china-geely-hakan-samuelsson-vendas-caem-40/",
+        "image": "https://images.noticiasautomotivas.com.br/img/f/2026/12/volvo-ex60-1-post-560182-1600x900-8fd26fad31d9.webp",
+        "data": "2026-12-28T14:00:04Z"
     },
     {
-        "title": "Habitar o tempo",
-        "body": "Recebi há um ano um diagnóstico de cancro. A notícia interrompe o tempo e lança um manto de opacidade sobre o futuro.",
-        "url": "https://observador.pt/opiniao/habitar-o-tempo-um-ano-depois/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:1006:1006:nowe:0:253/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21155244/Foto-3.jpg",
-        "data": "2026-12-28T00:06:18Z"
+        "title": "Paulo Duarte abandona seleção da Guiné-Conacri após meses de salários em atraso",
+        "body": "O treinador português Paulo Duarte anunciou a saída do comando técnico da seleção da Guiné-Conacri, justificando a decisão com vários meses de salários por pagar e condições de trabalho que considera insuficientes para uma equipa nacional daquela dimensão. O …",
+        "url": "https://canalalentejo.sapo.pt/paulo-duarte-abandona-selecao-da-guine-conacri-apos-meses-de-salarios-em-atraso/",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3ApVg1fh33kewkR186zYjszktkKGFwPFp%2BETGE7BQYy775dyZ9WyhJZuQuiAlub6sEKz%2BkfPHdK2hNolxa1ICoW4hAyjvXgTN3CTbWjksDjoaMLTGO%2B9N%2FHZsRGouOrdEZCX19DkkAR4XqkvRcTo76Uw%3D%3D",
+        "data": "2026-12-28T14:00:00Z"
     },
     {
-        "title": "'Parece que aumenta a boca': lip tint da Sephora com 10% off vale a pena?",
-        "body": "Veja as últimas notícias do UOL em um novo formato de consumir conteúdo em Flash. Confira vídeos e stories do que está acontecendo no mundo.",
-        "url": "https://www.uol.com.br/flash/?c=6b2be63b3d1a97fc96ae8780",
-        "image": "https://conteudo.imguol.com.br/c/flash/geral/e8/2026/12/23/capa-1798051357389_v2_1080x1350.jpg",
-        "data": "2026-12-28T00:06:14Z"
+        "title": "Corinthians estipula preço e admite negociar Breno Bidon",
+        "body": "O Corinthians pretende negociar Bidon por US$ 30 milhões (aproximadamente R$ 177 milhões) na próxima janela de transferências para o futebol europeu",
+        "url": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/corinthians-estipula-preco-e-admite-negociar-breno-bidon.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/05/bw/44/05bw44v9eb37o6e7vi6u1wzz9.jpg",
+        "data": "2026-12-28T14:00:00Z"
     },
     {
-        "title": "Um museu não pode esquecer por que existe",
-        "body": "Se todos os museus mostrarem os mesmos artistas, discutirem os mesmos temas e reproduzirem as mesmas modas, que razão teremos para os percorrer?",
-        "url": "https://jornaleconomico.sapo.pt/noticias/um-museu-nao-pode-esquecer-por-que-existe/",
-        "image": "https://jornaleconomico.sapo.pt/wp-content/uploads/2026/12/Helena_Mendes_Pereira_WEB.png",
-        "data": "2026-12-28T00:06:00Z"
+        "title": "Proteção de dados alerta para riscos de privacidade com uso de óculos inteligentes. Países Baixos já proibiram vendas",
+        "body": "A Comissão Nacional de Proteção de Dados recorreu à posição da EDPB para um alerta em relação aos riscos de privacidade associados aos óculos inteligentes. Nos Países Baixos uma decisão judicial proibiu a comercialização dos óculos da Meta, e, em Portugal, a …",
+        "url": "https://tek.sapo.pt/mobile/equipamentos/artigos/protecao-de-dados-alerta-para-riscos-de-privacidade-com-uso-de-oculos-inteligentes-paises-baixos-ja-proibiram-vendas/",
+        "image": "https://cdn.teknoticias.pt/uploads/2026/11/GuiaNOS-Meta_Oculos-Ray-Ban-3.jpeg",
+        "data": "2026-12-28T13:59:24Z"
     },
     {
-        "title": "O Velho do Restelo não come peixe de aviário",
-        "body": "O peixe faz parte da identidade portuguesa, mas a aquicultura continua a despertar desconfiança. Entre mitos, tradição e evidência, há ideias que merecem ser desconstruídas.",
-        "url": "https://observador.pt/opiniao/o-velho-do-restelo-nao-come-peixe-de-aviario/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:1200:1200:nowe:0:199/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/21115640/93062310-3fa0-4bc8-a652-a5b199bbbf6f.jpeg",
-        "data": "2026-12-28T00:05:55Z"
+        "title": "40% acham que Lula 4 será melhor que governo atual, diz pesquisa Nexus",
+        "body": "Pesquisa Nexus divulgada hoje mediu otimismo da população sobre o Lula 4 (2027-2030) em relação ao governo atual",
+        "url": "https://www.metropoles.com/colunas/bruno-luiz/40-acham-que-lula-4-sera-melhor-que-governo-atual-diz-pesquisa-nexus",
+        "image": "https://i.metroimg.com/4uCjyGXQ22NU8b8tS-zUG842szbUcdeYCqPgyQ1zD48/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/pronunciamento-lula.jpg",
+        "data": "2026-12-28T13:57:01Z"
     },
     {
-        "title": "NVIDIA e SpaceX juntam-se para criar centros de dados no espaço",
-        "body": "Muse Charm da Meta já está no mercado por 299 dólares | OpenAI alarga acesso ao Dots",
-        "url": "https://sapo.pt/artigo/nvidia-e-spacex-juntam-se-para-criar-centros-de-dados-no-espaco-6b31a96d4ecad1b7e5ae8f89",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AuHTguCZM2NF0cmVL0SOaRZcRfk2biRqol6GckzOnWsYFQPU0qV%2Fg7nxlGi5%2F1gKmxOzIj%2F64Az%2FkQLIho%2BH876k8XQd%2FXaqc6ZdJSst66kU3Zl9WLjr7MC8xyoatWZAt",
-        "data": "2026-12-28T00:05:00Z"
+        "title": "Balança comercial de bens dos EUA tem déficit de US$ 162,7 bi em novembro",
+        "body": "O déficit no comércio internacional de bens dos Estados Unidos foi de US$ 162,7 bilhões em novembro, um aumento de 8,7%, ou US$ 13,0 bilhões em relação aos US$ 149,7 bilhões registrados em outubro, segundo dados divulgados nesta segunda-feira (28) pelo Depart…",
+        "url": "https://valor.globo.com/mundo/noticia/2026/12/28/balanca-comercial-de-bens-dos-eua-tem-deficit-de-us-1627-bi-em-novembro.ghtml",
+        "image": "https://s2-valor.glbimg.com/p43C9xImFynsFNUATQ0FZqMUUOE=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/a/C/iD6AuwQpuNS9N8nGo3dw/2026-07-24t000559z-2023235421-rc2q0gavyz76-rtrmadp-3-usa-trump-tariffs.jpg",
+        "data": "2026-12-28T13:54:03Z"
     },
     {
-        "title": "Chiuuu… não façam barulho, o Manuel foi-se deitar",
-        "body": "Uns eram temidos pelo mau feitio, outros pela arrogância com que se dirigiam aos meninos médicos, outros, pelos conhecimentos que abundava nos seus conselhos. O Manuel era um príncipe desta linhagem.",
-        "url": "https://observador.pt/opiniao/boanoitemanuel-chiuuu-nao-facam-barulho-o-manuel-foi-se-deitar/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:467:467:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2021/05/03092808/photo-2021-04-28-22-24-06.jpg",
-        "data": "2026-12-28T00:03:46Z"
+        "title": "Milei elogia ataque dos EUA a Cuba e diz que apoiar “libertação” é “obrigação moral”",
+        "body": "Aliado de Donald Trump, o presidente argentino classificou o governo cubano como uma ditadura e elogiou a ofensiva americana\nThe post Milei elogia ataque dos EUA a Cuba e diz que apoiar “libertação” é “obrigação moral” appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/mundo/milei-elogia-ataque-dos-eua-a-cuba-e-diz-que-apoiar-libertacao-e-obrigacao-moral/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/2026-09-23T153541Z_807038525_RC23PNANFL5E_RTRMADP_3_UN-ASSEMBLY.jpg",
+        "data": "2026-12-28T13:52:18Z"
     },
     {
-        "title": "O canudo não é tudo, mas o conhecimento vale muito",
-        "body": "Tornou-se moda dizer que a faculdade é uma perda de tempo e olhar com desdém para quem estuda. Os números e a vida real dizem outra coisa.",
-        "url": "https://observador.pt/opiniao/o-canudo-nao-e-tudo-mas-o-conhecimento-vale-muito/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:983:983:nowe:20:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/17001541/Joao-Dias.jpeg",
-        "data": "2026-12-28T00:03:28Z"
+        "title": "Internacional ganha reforço do Vasco após destaque na Série B",
+        "body": "O Internacional encaminhou a contratação de Lyncon, zagueiro de 21 anos que pertence ao Vasco",
+        "url": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-28/internacional-ganha-reforco-do-vasco-apos-destaque-na-serie-b.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/4o/od/bz/4oodbzztpmy3sqfof7lfm9yjk.jpg",
+        "data": "2026-12-28T13:52:00Z"
     },
     {
-        "title": "Reforma no ensino, pelo voz de um estudante de Secundário",
-        "body": "Uma análise à proposta de reforma da escolaridade obrigatória, na perspectiva de um estudante do ensino secundário, destacando os seus potenciais benefícios para o futuro do ensino em Portugal.",
-        "url": "https://observador.pt/opiniao/reforma-do-sistema-de-ensino-pelo-voz-de-um-estudante-de-secundario/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:747:747:nowe:0:426/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/22123611/foto-de-perfil.jpg",
-        "data": "2026-12-28T00:01:51Z"
+        "title": "Ataque dos EUA a Cuba reabre dois séculos de intervencionismo norte-americano na América Latina",
+        "body": "Bombardeamento de precisão no Porto de Havana constitui a ação militar direta mais grave contra a ilha desde 1961 e, segundo o politólogo António Tavares, abre cenários de alta incerteza regional enquanto testa os limites do apoio da China e da Rússia ao regi…",
+        "url": "https://24noticias.sapo.pt/atualidade/artigos/ataque-dos-eua-a-cuba-reabre-dois-seculos-de-intervencionismo-norte-americano-na-america-latina",
+        "image": "https://assets.daaam.app/file/cd756217ed6d43d8aecfaa190fd29fcb.webp",
+        "data": "2026-12-28T13:51:48Z"
     },
     {
-        "title": "Jair Ventura pede, e Internacional contrata joia do Vasco",
-        "body": "O Internacional encaminhou a contratação por empréstimo do zagueiro Lyncon, de 21 anos, que ...",
-        "url": "https://rtiesporte.com.br/jair-ventura-internacional-contrata-joia-vasco/",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/186735794-2026-internacional-tecnico-jair-ventura-vasco-zagueiro-lyncon.jpg",
-        "data": "2026-12-27T23:48:40Z"
+        "title": "Governos da América do Sul divergem sobre ataque dos EUA contra Cuba",
+        "body": "Argentina e Colômbia apoiam ofensiva, enquanto Brasil e Uruguai condenam ação e apontam violação do direito internacional",
+        "url": "https://www.metropoles.com/mundo/governos-da-america-do-sul-divergem-sobre-ataque-dos-eua-contra-cuba",
+        "image": "https://i.metroimg.com/hDg0ZdMLgcY3LuuYNOb8WsaN_GGI5_NkiOLtxYf-OL0/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/5492789294_7fd656c6bc_o.jpg",
+        "data": "2026-12-28T13:49:50Z"
     },
     {
-        "title": "Milei critica Cuba e oferece ajuda para tirar o país da \"tirania comunista\"",
-        "body": "EUA ameaçam uma ofensiva militar contra a ilha; em outubro, a Argentina votou contra resolução da ONU pelo fim do embargo americano a Havana",
-        "url": "https://www.metropoles.com/mundo/milei-critica-cuba-e-oferece-ajuda-para-tirar-o-pais-da-tirania-comunista",
-        "image": "https://i.metroimg.com/AHM0c7ppuVNQoUy8cfct-1728HGeXjB78vL7FgBtqZM/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/61a6c7dd-javier-milei-argentina.jpg",
-        "data": "2026-12-27T23:45:33Z"
+        "title": "Amorim diz que ataque dos EUA a Cuba viola Carta da ONU e tem efeitos imprevisíveis",
+        "body": "O ex-chanceler classificou o cenário como \"o pior possível\" e alertou para as graves consequências da ofensiva americana\nThe post Amorim diz que ataque dos EUA a Cuba viola Carta da ONU e tem efeitos imprevisíveis appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/mundo/amorim-diz-que-ataque-dos-eua-a-cuba-viola-carta-da-onu-e-tem-efeitos-imprevisiveis/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2024/08/celso-amorim.jpg",
+        "data": "2026-12-28T13:48:59Z"
     },
     {
-        "title": "Marcelinho Carioca detona Depay no Corinthians: \"Tem que baixar a bolinha\"",
-        "body": "Ídolo do Timão afirma que condições do holandês para renovar \"quebrou o vestiário\" e que \"jogador normal\" está cheio",
-        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-27/marcelinho-carioca-detona-depay-no-corinthians---tem-que-baixar-a-bolinha-.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/5q/ml/7x/5qml7xd6hitzn23zktxfnng84.jpg",
-        "data": "2026-12-27T23:45:31Z"
+        "title": "China ameaça revidar lei de chips dos Estados Unidos",
+        "body": "Pequim promete contramedidas se a regra entrar em vigor; mercado americano também reage ao ataque dos EUA a alvos em Cuba\nO post China ameaça revidar lei de chips dos Estados Unidos apareceu primeiro em Olhar Digital.",
+        "url": "https://olhardigital.com.br/2026/12/28/pro/china-ameaca-revidar-lei-de-chips-dos-estados-unidos/",
+        "image": "https://olhardigital.com.br/wp-content/uploads/2026/12/Destaque-Chips-EUA-China-scaled.jpg",
+        "data": "2026-12-28T13:48:29Z"
     },
     {
-        "title": "Trump quer bloquear transferências de dinheiro para a Somália",
-        "body": "Donald Trump anunciou a intenção de bloquear as remessas de dinheiro dos EUA para a Somália, alegando razões de segurança nacional. A decisão poderá afetar famílias somalis que dependem deste apoio financeiro.",
-        "url": "https://sapo.pt/artigo/trump-quer-bloquear-transferencias-de-dinheiro-para-a-somalia-6b31a5fb8a37cc8e257d7961",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A%2B8afi%2BWowZxiwCxtBWxx1qVlwHkI0ffyY%2B8qYrqu2lUzOFYKL2%2FK80nY2RN0Kv2JI2o0xZ1nAv%2Fu%2Fbk1K6Ry%2BAyCV%2FLlwKGD9U3DzAmWVW6MeTFirY1Z%2B1mL3Xw7nT1J7Efsj4J%2FP8EnFX0tWgpx0A%3D%3D",
-        "data": "2026-12-27T23:45:00Z"
-    },
-    {
-        "title": "O que visitar em Phuket: uma viagem pela maior ilha da Tailândia",
-        "body": "Uma viagem entre praias e templos centenários! Descubra o que visitar em Phuket, incluindo dicas ...",
-        "url": "https://www.terra.com.br/vida-e-estilo/turismo/o-que-visitar-em-phuket-uma-viagem-pela-maior-ilha-da-tailandia,4beea48fb09b53faba9b42cccb691740r65z7vnb.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/1268343755-phuket-tailandia-o-que-visitar.jpg",
-        "data": "2026-12-27T23:37:42Z"
-    },
-    {
-        "title": "Professor de química declara vitória na eleição presidencial da Sérvia",
-        "body": "Radomir Saicic, de 65 anos, foi o candidato de movimento estudantil, que já havia vencido disputa legislativa em outubro",
-        "url": "https://veja.abril.com.br/mundo/professor-de-quimica-declara-vitoria-na-eleicao-presidencial-da-servia/",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261227__E3GN9HJ__v1__HighRes__SerbiaPoliticsElection.jpg?crop=1&resize=1212,909",
-        "data": "2026-12-27T23:35:57Z"
-    },
-    {
-        "title": "Palmela investe quase 48 mil euros na Casa Mãe da Rota de Vinhos",
-        "body": "A reabilitação da Casa Mãe da Rota de Vinhos em Palmela, com um investimento de 48 mil euros, promete fortalecer o enoturismo regional.",
-        "url": "https://sapo.pt/artigo/palmela-investe-quase-48-mil-euros-na-casa-mae-da-rota-de-vinhos-6b31ac828a37cc8e257dd531",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A8Y2AsIfYgNZYy81Q5%2BAWlix2Dj0bq4T4%2Fu3YPxr3FwbhVR%2FlqIw%2ByITV2%2F36KnhXhGntuSGfpsT%2FdLeP%2B4Pe9a9A79Tn5xluHNeOO7xR%2BLmKYCURnoJcSjNjstSP1uOybepVHu2asXSoO1ytjhvUN9iLt2wVEfhVpuqTJgog9C48u81uCVAkfKnlQ6RhckqcDhbk09l1%2BKKvvXqk00t5Xw%3D%3D",
-        "data": "2026-12-27T23:30:00Z"
-    },
-    {
-        "title": "Intervenção militar à vista? Trump diz que Estados Unidos têm \"oportunidade de libertar\" Cuba",
-        "body": "Em entrevista à estação televisiva Fox News, o Presidente norte-americano acusou o Governo cubano de “estar a fabricar mísseis e drones por todo o país”.",
-        "url": "https://sicnoticias.pt/mundo/eua/2026-12-27-intervencao-militar-a-vista--trump-diz-que-estados-unidos-tem-oportunidade-de-libertar-cuba-ab6d422f",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3ArBV6RQkuoMJRT9TyEnZDMz2pxcKnvRHXS%2BbnfGkEnN0RkEGajerXpK9%2Bs9qFanJ7IPUTJTFzotXCW6qJZMcpxh5hvdVgBdCv%2FWOiJo9R5l9c6QGGwZEJVrhSz%2Fry9MOEu6ogbnqbWFwWkanY1%2Bg2H6P%2Bjb8Iu98AVbIURX5T6bc%3D",
-        "data": "2026-12-27T23:27:56Z"
-    },
-    {
-        "title": "Candidato dos estudantes conquista vitória avassaladora e será presidente da Sérvia",
-        "body": "Radomir Saicic, professor de química sem experiência política, alcança mais de 80% dos votos",
-        "url": "https://www1.folha.uol.com.br/mundo/2026/12/projecao-indica-vitoria-de-candidato-dos-estudantes-em-eleicao-presidencial-na-servia.shtml",
-        "image": "https://f.i.uol.com.br/fotografia/2026/12/27/17984048596b317afb614b4_1798404859_3x2_md.jpg",
-        "data": "2026-12-27T23:25:18Z"
-    },
-    {
-        "title": "De 'A Leste do Éden' a 'DTF St. Louis': as 26 melhores séries de TV de 2026",
-        "body": "Entre dramas e comédias, os críticos da BBC Caryn James e Hugh Montgomery indicam as 26 melhores séries de TV de 2026.",
-        "url": "https://www.bbc.com/portuguese/articles/cmvggwp4npn9o",
-        "image": "https://ichef.bbci.co.uk/news/1024/branded_portuguese/e6a5/live/6cf343b0-ff04-11f1-b462-6bbda1ac84cb.jpg",
-        "data": "2026-12-27T23:21:24Z"
-    },
-    {
-        "title": "Histórico: Beau Greaves é a primeira mulher a chegar aos oitavos de final do Mundial de dardos",
-        "body": "Inglesa ultrapassou Jack Drayton",
-        "url": "https://www.abola.pt/noticias/historico-beau-greaves-e-a-primeira-mulher-a-chegar-aos-oitavos-de-final-do-mundial-de-dardos-2026122722253723196",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AKiObUgiboEHxaB0EjuJdAwBj8Zw4Ixb5PcJLfmCkO5IYIOaWNrCFWI1di2vCDycFShd%2FIw4Hgy3VDVIb1xJxdrjyffp6Xt4zqGxPq98OU8kFM1MdzMVkb0aOA4CtTlsMH12Yt6I3ltcPERfiE9eJ4Xrp38%2BnK3falNL2ssQFHIZ%2BN0w%2BMm0w4jJmLAu2D1jR",
-        "data": "2026-12-27T23:21:04Z"
-    },
-    {
-        "title": "Andreu Freixes: conheça o espanhol que comandará o futebol do Bahia",
-        "body": "Antes de mais nada, o Bahia anunciou, neste domingo, 27, Andreu Freixes como novo responsável ...",
-        "url": "https://rtiesporte.com.br/andreu-freixes-comandara-o-futebol-do-bahia/",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/2136330421-andreu-freixes.png",
-        "data": "2026-12-27T23:18:39Z"
-    },
-    {
-        "title": "Montenegro chega aos mil dias no poder e defende resultados",
-        "body": "Luís Montenegro atinge mil dias como primeiro-ministro de Portugal, destacando conquistas em políticas económicas e sociais, e a decisão histórica sobre o novo aeroporto de Lisboa.",
-        "url": "https://sapo.pt/artigo/montenegro-chega-aos-mil-dias-no-poder-e-defende-resultados-6b319c0e8a37cc8e257cc093",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A2%2Fev5UeVFwHzwji92JuiL5STuTk%2FLrRFjw9r08FFQ4SyftFd2DKcphpafFnhAHKXw4ZARfA6hFcCQsvQm5CK37Ogl0dUn5%2BDCj2%2FqlPSKDksQEjXZeQcEBYI7iEEV55e",
-        "data": "2026-12-27T23:15:00Z"
-    },
-    {
-        "title": "Terminou o pesadelo: jogadora brasileira libertada pela Rússia em troca por alegado espião",
-        "body": "Letícia Villar está de volta ao Brasil, com outros cinco compatriotas",
-        "url": "https://www.record.pt/futebol/futebol-de-praia/detalhe/terminou-o-pesadelo-jogadora-brasileira-libertada-pela-russia-em-troca-por-alegado-espiao",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A4HdMBpjFS4%2Bes5GAtQj7%2BJnN3doLcUeft5BOLUjl1YCKQIQpWg6F9QQQGurCgnhEj1y5u3Ig5cetUaLqN2PuggI9zpbsBUFFGZSQGx0uDjVKYh4JEIpJpKkw0cQ0DmBx3isM%2FzWsXkEuMqUs%2BZsXdQ%3D%3D",
-        "data": "2026-12-27T23:14:49Z"
-    },
-    {
-        "title": "23h. Radomir Saicic eleito presidente da Sérvia",
-        "body": "Candidato já declarou vitória e promete cooperar com Governo, que foi eleito em outubro com maioria absoluta da Lista de Estudantes. Ainda, EUA querem negociar acordo com Irão sem intermediários.",
-        "url": "https://observador.pt/programas/noticiario/as-noticias-das-23h-2233/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-        "data": "2026-12-27T23:11:58Z"
-    },
-    {
-        "title": "Democratas e republicanos alertam Trump contra ataque a Cuba",
-        "body": "Vozes da política norte-americana, mas também de outros países, reforçaram apelos num fim de semana de tensão e movimentações militares. Trump vê \"oportunidade para libertar Cuba\".",
-        "url": "https://observador.pt/2026/12/27/democratas-e-republicanos-alertam-trump-contra-ataque-a-cuba-que-agradece-solidariedade/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:2000:1124:nowe:0:105/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/24180435/48341088.jpg",
-        "data": "2026-12-27T23:07:05Z"
-    },
-    {
-        "title": "Trump diz que não assinará lei que restringe venda de chips dos EUA à China",
-        "body": "Republicano afirma que proposta ameaça relações comerciais com Pequim e prejudica agricultores e empresas norte-americanas",
-        "url": "https://www.metropoles.com/mundo/trump-lei-venda-chips-eua-china",
-        "image": "https://i.metroimg.com/YJb9bM9g5Ek9dk5iX_1l2r9bYUSDP006-sqkOIftWzk/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/10/donald-trump-aprovacao.jpg",
-        "data": "2026-12-27T23:04:30Z"
-    },
-    {
-        "title": "Custos da Copa derrubam Ebitda da Globo em 65% no terceiro trimestre e faz canal rever planos para 2027",
-        "body": "A Globo registrou queda de 65% no Ebitda ajustado do terceiro trimestre de 2026, em meio ao aumento dos custos com direitos esportivos e produção, especialmente relacionados à Copa do Mundo. O indicador passou de R$ 485 milhões para R$ 172 milhões na comparaç…",
-        "url": "https://rd1.com.br/custos-da-copa-derrubam-ebitda-da-globo-em-65-no-terceiro-trimestre-e-faz-canal-rever-planos-para-2027/",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/1658489764-91ea1da3design-sem-nome.png",
-        "data": "2026-12-27T23:03:22Z"
-    },
-    {
-        "title": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
-        "body": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de ...",
-        "url": "https://www.terra.com.br/noticias/conseguir-asilo-ou-cidadania-na-uniao-europeia-esta-mais-dificil,6c0cd0ecf6b52887105dc5effae896957i96w6lq.html",
+        "title": "Líder de direita da Espanha pede moderação e transição pacífica em Cuba",
+        "body": "‌O líder do Partido Popular ​da Espanha, ​Alberto Núñez Feijóo, pediu nesta ⁠segunda-feira ...",
+        "url": "https://www.terra.com.br/noticias/mundo/lider-de-direita-da-espanha-pede-moderacao-e-transicao-pacifica-em-cuba,ca8634e7d66d56cf3b8fe9d357700bb70yvjnc2o.html",
         "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png",
-        "data": "2026-12-27T23:02:01Z"
+        "data": "2026-12-28T13:47:54Z"
     },
     {
-        "title": "Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar",
-        "body": "Segundo autoridades brasileiras e americanas, ele se passava por brasileiro para conseguir se infiltrar em instituições de outros países\nThe post Quem é Sergei Cherkasov, espião russo extraditado pelo Brasil em troca de Lelê Villar appeared first on InfoMoney.",
-        "url": "https://www.infomoney.com.br/brasil/quem-e-sergei-cherkasov-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar/",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2021/03/Site-thumb-de-materia.png?fit=1280%2C720&quality=70&strip=all",
-        "data": "2026-12-27T23:01:23Z"
+        "title": "Efeito Trabuco? Mercado já projeta superávit primário de 0,05% em 2029, segundo o Focus",
+        "body": "Instituições projetam um pequeno superávit de 0,05% em 2029 e melhoram estimativas de 2027 e de 2028",
+        "url": "https://veja.abril.com.br/economia/efeito-trabuco-mercado-ja-projeta-superavit-primario-de-005-em-2029-segundo-o-focus/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261207__D9RQ6DD__v1__HighRes__BrazilEconomyGovernmentPresser.jpg?crop=1&resize=1212,909",
+        "data": "2026-12-28T13:45:40Z"
     },
     {
-        "title": "Flaco López, do Palmeiras, é homenageado em sua cidade natal",
-        "body": "Atacante argentino é natural de San Lorenzo, e participou do lançamento de um mural com imagens suas",
-        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-27/flaco-lopez--do-palmeiras--e-homenageado-em-sua-cidade-natal.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/ak/nb/2f/aknb2fehstdt192k2nkamek72.jpg",
-        "data": "2026-12-27T23:00:59Z"
+        "title": "CEO da Microsoft questiona se IA vai melhorar a vida das pessoas",
+        "body": "O CEO da Microsoft, Satya Nadella, fez uma publicação na rede social X onde questiona se a Inteligência Artificial está a ter um impacto positivo na vida das pessoas, comparando a tecnologia com as obras de arte que eram criadas no Renascimento.",
+        "url": "https://www.noticiasaominuto.com/tech/3105729/ceo-da-microsoft-questiona-se-ia-vai-melhorar-a-vida-das-pessoas",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AitNagRf5W9wy23kRH0hemC1AtsBwpM0X8Zo1h6TJCzu6Rya%2B2Td%2BLbHLredol7yVOkNwzwO4TPTMpy8MDIb%2F7R8DySMgNK%2BFmwMhOk3nVnXUmSJKcHy95%2Ff2XrtIW3U09ysjYzbHDbtLqmlyMHwIUDIZnts5dudfVKntAZEp8KCFzlAK%2FqxFuirilkSmO4hI4klgJE7Qql4W0WT3tQlEIs5TTQnNe55KiI5%2Bv%2FZXP7bkt3IS5tNzkiGZkofYhOGPFld6OqQT36PfeC7bPz81HU4r52wlN8nijaqA%2Fr%2BwJNz4uBTPBUJSh90RkioUXMkYl%2FtKn1Vcpo8EivtyPLfzsXA0ZK%2FBB2F0jbsMTcUphpa4FI0ahXA4xYrcxxqnPT6Z9rH%2FBFFiPeK4dZF0AMbw5Q%3D%3D",
+        "data": "2026-12-28T13:45:38Z"
     },
     {
-        "title": "O que são os vírus gigantes e como eles desafiam a biologia tradicional",
-        "body": "Descobertas de genomas com milhares de genes e partículas visíveis reorganizaram os conceitos sobre o que define a vida.",
-        "url": "https://super.abril.com.br/ciencia/o-que-sao-os-virus-gigantes-e-como-eles-desafiam-a-biologia-tradicional/",
-        "image": "https://super.abril.com.br/wp-content/uploads/2026/04/SI_486_Virus_gigantes.jpg?crop=1&resize=1212,909",
-        "data": "2026-12-27T23:00:20Z"
+        "title": "CVM determina suspensão de ofertas de corretora internacional no Brasil",
+        "body": "A Comissão de Valores Mobiliários (CVM) determinou a suspensão imediata das ofertas públicas de serviços de intermediação de valores mobiliários da Fintana Trading Ltd. destinadas a investidores residentes no Brasil. A decisão consta do Ato Declaratório nº 26…",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/28/cvm-determina-suspenso-de-ofertas-de-corretora-internacional-no-brasil.ghtml",
+        "image": "https://s2-valor.glbimg.com/pJGx3RFnjseRnnfB3VtMCsECpxs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/M/F/34vd60ROSrBoTuBvpNFA/foto18fin-101-virgo-c6.jpg",
+        "data": "2026-12-28T13:44:44Z"
     },
     {
-        "title": "Hugo Souza manda recado a Yuri Alberto: 'Mato ele se for para o Palmeiras'",
-        "body": "Hugo Souza, goleiro do Corinthians, brincou com a possibilidade de o atacante Yuri Alberto, seu ...",
-        "url": "https://www.terra.com.br/esportes/futebol/hugo-souza-manda-recado-a-yuri-alberto-mato-ele-se-for-para-o-palmeiras,29a53f5d1be6de63b8935e68ad2bd21f2hstqi4z.html",
+        "title": "Reino Unido manifesta preocupação com ataques dos EUA a Cuba, pede respeito ao direito internacional",
+        "body": "O ‌Reino Unido manifestou preocupação nesta segunda-feira com os ​ataques militares dos ​Estados ...",
+        "url": "https://www.terra.com.br/noticias/mundo/reino-unido-manifesta-preocupacao-com-ataques-dos-eua-a-cuba-pede-respeito-ao-direito-internacional,41732b01eb204cd32a9edddf688b768asxw3lh0g.html",
         "image": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png",
-        "data": "2026-12-27T23:00:14Z"
+        "data": "2026-12-28T13:43:53Z"
     },
     {
-        "title": "Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia",
-        "body": "O presidente afirmou que o Fed destrói a riqueza nacional e impede que a economia atinja seu pleno potencial\nThe post Trump aponta Fed como inimigo principal dos EUA, superando China e Rússia appeared first on InfoMoney.",
-        "url": "https://www.infomoney.com.br/mundo/trump-aponta-fed-como-inimigo-principal-dos-eua-superando-china-e-russia/",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/469987360.jpg",
-        "data": "2026-12-27T22:59:22Z"
+        "title": "Brasil precisa de 'pacificação entre os três poderes', diz analista sobre desafios políticos de 2027",
+        "body": "Brasília prepara as estruturas para a festa da posse de Luiz Inácio Lula da Silva, no dia 5 de janeiro. Mas, muito além de palco e esquema de segurança, o governo sabe dos desafios que terá pela frente, com um Congresso mais à direita e pendências não resolvi…",
+        "url": "https://www.terra.com.br/noticias/brasil/brasil-precisa-de-pacificacao-entre-os-tres-poderes-diz-analista-sobre-desafios-politicos-de-2027,7b1d43769829dc784f2656d31bbc47fa9i95dhyk.html",
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/1468580748-000-42zn2qw.jpg",
+        "data": "2026-12-28T13:43:35Z"
     },
     {
-        "title": "Espião russo devolvido pelo Brasil escondeu equipamentos em mata de SP",
-        "body": "Segundo o FBI, espião Sergey Cherkasov fez mapa e fotos do esconderijo, em construção abandonada em Cotia, dias antes de embarcar para Haia",
-        "url": "https://www.metropoles.com/sao-paulo/espiao-russo-devolvido-pelo-brasil-escondeu-equipamentos-em-mata-de-sp",
-        "image": "https://i.metroimg.com/apJuf7d1Rd-qp1PqJrZfnwUf9_NOf3AHeRGwdg0p7O0/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2024/04/10113837/Foto-Sergey-Vladimirovich-Cherkasov.jpg",
-        "data": "2026-12-27T22:54:28Z"
+        "title": "Sem ar-condicionado inteligente: como pintar 340 telhados de branco derrubou o calor e economizou 560 kWh por ano nos EUA",
+        "body": "Antes de investir em mais climatização para combater o calor que já entrou em um imóvel, a solução pode ser simplesmente impedir que o telhado o absorva.",
+        "url": "https://www.xataka.com.br/sustentabilidade/sem-ar-condicionado-inteligente-como-pintar-340-telhados-branco-derrubou-calor-e-economizou-560-kwh-ano-nos-eua",
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/1697790995-13662000.jpeg",
+        "data": "2026-12-28T13:42:13Z"
     },
     {
-        "title": "Cuba: Trump diz que Estados Unidos têm “oportunidade de libertar” a ilha",
-        "body": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que o país tem \"a oportunidade de libertar Cuba\", numa entrevista à estação televisiva Fox News, numa altura em que aumentam os rumores sobre um ataque norte-americano à ilha.",
-        "url": "https://executivedigest.sapo.pt/cuba-trump-diz-que-estados-unidos-tem-oportunidade-de-libertar-a-ilha/",
-        "image": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/09/trump.jpg",
-        "data": "2026-12-27T22:52:42Z"
+        "title": "Seleção feminina entra no ano da Copa com prestígio e desafios em campo",
+        "body": "A seleção brasileira feminina chegará a 2027 com a oportunidade de disputar a Copa do Mundo em casa, uma torcida mobilizada e a possibilidade de transformar a evolução dos últimos anos em uma boa campanha. A rapidez com que os pacotes do Passaporte Sel",
+        "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/28/selecao-feminina-entra-no-ano-da-copa-com-prestigio-e-desafios-em-campo.htm",
+        "image": "https://conteudo.imguol.com.br/c/esporte/1b/2026/12/10/jogadoras-do-brasil-comemoram-gol-em-amistoso-contra-o-japao-1796952352528_v2_4x3.jpg",
+        "data": "2026-12-28T13:40:59Z"
     },
     {
-        "title": "Trump diz que deixará lei sobre exportação de chips entrar em vigor sem assinatura e critica impacto na relação com China",
-        "body": "Presidente dos EUA alega que projeto prejudicará agricultores, fabricantes de medicamentos e contribuintes",
-        "url": "https://veja.abril.com.br/mundo/trump-diz-que-deixara-lei-sobre-exportacao-de-chips-entrar-em-vigor-sem-assinatura-e-critica-impacto-na-relacao-com-china/",
-        "image": "https://veja.abril.com.br/wp-content/uploads/2026/11/gettyimages-2302280991-594x594-1.jpg?crop=1&resize=1212,909",
-        "data": "2026-12-27T22:51:24Z"
+        "title": "Escola deixou de ser espaço de construção e passou apenas a reproduzir conhecimento, diz filha de Paulo Freire",
+        "body": "Fátima Freire lança livro no qual explica sua pedagogia, que nasceu a partir de diálogos com o pai",
+        "url": "https://www1.folha.uol.com.br/educacao/2026/12/escola-deixou-de-ser-espaco-de-construcao-e-passou-apenas-a-reproduzir-conhecimento-diz-filha-de-paulo-freire.shtml",
+        "image": "https://f.i.uol.com.br/fotografia/2026/11/19/17950999176aff0d0d4c1d5_1795099917_3x2_md.jpg",
+        "data": "2026-12-28T13:40:59Z"
     },
     {
-        "title": "Mais de duas dezenas de jovens morrem esmagados antes de concerto em Camarões",
-        "body": "Tragédia aconteceu na noite de sábado, quando milhares de fãs tentavam ingressar num estádio para o concerto do 'rapper' Tiakola. Governo abriu inquérito e o músico cancelou a digressão africana.",
-        "url": "https://sapo.pt/artigo/mais-de-duas-dezenas-de-jovens-morrem-esmagados-antes-de-concerto-em-camaroes-6b3196b0a27590ca0e0ab26f",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AH%2BDPEfYi2OaWsEmixLuKzFklk%2BtfLJmSAo3o96ONKxkvae2119pj7wAoccmEqSzJ430l%2Bmg%2F0ztg%2BWs5ugD87wV73Nm6IK4%2FUht8qpiafRo%3D",
-        "data": "2026-12-27T22:49:54Z"
+        "title": "Não é só \"Dune 3\": censura chinesa também trava o musical \"Hamilton\"",
+        "body": "Após cancelarem a antestreia do épico de ficção científica, as autoridades chinesas negaram autorização para a digressão do espetáculo musical em 2027.",
+        "url": "https://sapo.pt/artigo/nao-e-so-dune-3-censura-chinesa-tambem-trava-o-musical-hamilton-6b326404a27590ca0e185847",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3ArlybDs1zruszpnL8z6P064M%2BLrPlRrV82HsrDaLpFG7shzYMHLiOxvENASyn9lb1o%2FmUr2yeDzUPPytzAR8vOHEoGEbaB%2FyeCPuR4ZjNjnxTFa7upkZudbW2%2BOES3QxW",
+        "data": "2026-12-28T13:40:19Z"
     },
     {
-        "title": "Flamengo entrega renovações de dupla a dirigente jurídico",
-        "body": "Rodrigo Monteiro é o novo chefe do futebol rubro-negro",
-        "url": "https://esporte.ig.com.br/colunas/rtiesportes/2026-12-27/flamengo-entrega-renovacoes-de-dupla-a-dirigente-juridico.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/a0/ae/gv/a0aegvegd5blbpaab34nf05e4.jpg",
-        "data": "2026-12-27T22:47:30Z"
+        "title": "Flamengo planeja transmitir os próprios jogos a partir de 2030",
+        "body": "Clube quer assumir controle das transmissões e explorar comercialmente direitos de imagem após fim do atual contrato com a Rede Globo",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/flamengo-planeja-transmitir-os-proprios-jogos-a-partir-de-2030.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/07/a5/tx/07a5txpgyv1nrwgt3tq3h0drt.jpg",
+        "data": "2026-12-28T13:40:06Z"
     },
     {
-        "title": "Teoria de Janeiro supõe que o início do ano pode favorecer a vida amorosa",
-        "body": "Segundo uma coach de relacionamentos, a Teoria de Janeiro pode ser promissora tanto para os solteiros quanto para quem está em uma relação",
-        "url": "https://www.metropoles.com/vida-e-estilo/teoria-de-janeiro-supoe-que-o-inicio-do-ano-pode-favorecer-a-vida-amorosa",
-        "image": "https://i.metroimg.com/3_Q4Ac1RZJ89kH3AKsnGn5J053qEa1xJRXnYW2Mdveg/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/janeiro.jpg",
-        "data": "2026-12-27T22:37:58Z"
+        "title": "Amanda Araújo mostra família sem Richarlison após polêmica",
+        "body": "Amanda Araújo publicou vídeo com a família sem Richarlison e voltou a alimentar rumores de crise após a polêmica envolvendo o jogador.",
+        "url": "https://www.treta.com.br/amanda-araujo-familia-sem-richarlison/",
+        "image": "https://www.treta.com.br/wp-content/uploads/2026/12/a-influenciadora-digital-amanda-araujo-1798391618206_v2_615x300.png",
+        "data": "2026-12-28T13:40:00Z"
     },
     {
-        "title": "Não passe a virada de branco: veja qual é e como usar a cor de 2027",
-        "body": "A cor de 2027 é o laranja, de coragem, alegria e prosperidade. Veja como combinar com branco, rosa, dourado e verde na virada.Confira também:+ Saiba tudo sobre o seu jeito ser, desafios e potenciais. Faça o seu Mapa Astral aqui e leia uma amostra grátis.+ Des…",
-        "url": "https://delas.ig.com.br/parceiros/personare/2026-12-27/nao-passe-a-virada-de-branco--veja-qual-e-e-como-usar-a-cor-de-2027.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/cg/jn/ik/cgjnikape0j1gvii90m5pr1dh.jpg",
-        "data": "2026-12-27T22:36:23Z"
+        "title": "Sua memória RAM está travando tudo? Veja estas opções DDR5 em promoção",
+        "body": "Se o seu computador anda travando ou você está montando uma nova máquina, este é o momento certo para investir em memória RAM. Reunimos três opções de módulos DDR5 da xQuant disponíveis na Amazon — tecnologia atual, chips confiáveis e frequências que fazem di…",
+        "url": "https://olhardigital.com.br/2026/12/28/reviews/sua-memoria-ram-esta-travando-tudo-veja-estas-opcoes-ddr5-em-promocao-4/",
+        "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-memorias-ram-28.jpg",
+        "data": "2026-12-28T13:40:00Z"
     },
     {
-        "title": "Palmela reforça enoturismo com investimento de 48 mil euros",
-        "body": "Palmela reforça o enoturismo ao investir quase 48 mil euros na reabilitação da Casa Mãe da Rota de Vinhos, um ponto central para a cultura local.",
-        "url": "https://sapo.pt/artigo/palmela-reforca-enoturismo-com-investimento-de-48-mil-euros-6b319222425707e5abf0a18c",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AqWVqf1pqseU0hiBKHSXvEs3zlJBYq0S9ubsvKQegdkbDhGrSyvbHoE0yEVOaM1Wvof8zbaWvxleKUxH4JjsmFZ%2BWcAqBNgHpgRla84rPqELipBPI7CtH7GQ8koXTmh%2BF",
-        "data": "2026-12-27T22:30:03Z"
+        "title": "Trump ataca Cuba a seis dias da posse de um novo Congresso",
+        "body": "Democratas já haviam anunciado projeto para barrar verba de guerra contra a ilha; ataque ocorreu sem aval do Legislativo",
+        "url": "https://www.metropoles.com/colunas/matheus-leitao/trump-ataca-cuba-a-seis-dias-da-posse-de-um-novo-congresso",
+        "image": "https://i.metroimg.com/Kn2UI__mkzwPKJiM_dbOXAexoOI46xY2tFpgmi-Or8c/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/cuba.jpg",
+        "data": "2026-12-28T13:38:41Z"
     },
     {
-        "title": "Sobe & Desce: 28 de dezembro",
-        "body": "Os altos e baixos dos protagonistas da atualidade nacional e internacional.",
-        "url": "https://sapo.pt/artigo/sobe-desce-28-de-dezembro-6b31919d4ecad1b7e5acf68f",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3A%2FoPpWFOKxORy%2BA8fg5H6OX%2BNdShAu6upctoujQiHfZKGpSM64Jh0Rl0%2Bz3vOXS%2BoUbL5DbnVXBuYruu3LuXVFgVQI3T%2BtkyOQYRt5N65d%2FUTToZWBnstjYsXA8Aylopa",
-        "data": "2026-12-27T22:30:00Z"
+        "title": "Cuba promete resistir após ataque dos EUA",
+        "body": "Governo denuncia violação internacional e discute medidas diante da ação militar norte-americana; Rússia também critica ofensiva",
+        "url": "https://ultimosegundo.ig.com.br/2026-12-28/cuba-promete-resistir-apos-ataque-dos-eua.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/8z/uk/cj/8zukcjgtrjzp72d4mrsaxhsan.jpg",
+        "data": "2026-12-28T13:37:37Z"
     },
     {
-        "title": "Luís Montenegro assinala 1.000 dias como primeiro-ministro \"sem promessas desgarradas e sem ilusões\"",
-        "body": "Numa publicação na rede social X, Montenegro destaca o \"aumento dos rendimentos\", a \"redução de impostos\" e o \"combate à burocracia\".",
-        "url": "https://sicnoticias.pt/pais/politica/2026-12-27-luis-montenegro-assinala-1.000-dias-como-primeiro-ministro-sem-promessas-desgarradas-e-sem-ilusoes-817448a2",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3ASBqi0VyQeBSlD6VE9dx9VryFfUpY5Ju5VJQFnlysNZG8w%2BUxalw9%2BX1g3HSs74Bs1Op%2BUdGT5RHPREZ8pAbofFn3zHTxFB6U45vHMoZWRRdsMLjvw8orX3H4YbWs1q6FrOvaAtCe6gyh5Wn9j2PbB2MWM9b%2FbqPWh94wk58nPus%3D",
-        "data": "2026-12-27T22:28:00Z"
+        "title": "Diretor de Persona e Metaphor ReFantazio anuncia trabalhar em novo jogo",
+        "body": "Katsura Hashiro alega que novo projeto será uma evolução do gênero de JRPG",
+        "url": "https://www.metropoles.com/colunas/metropoles-games/diretor-de-persona-e-metaphor-refantazio-anuncia-trabalhar-em-novo-jogo",
+        "image": "https://i.metroimg.com/e2295dCL_ZTdOwT3Vhn_9gTjB3Dm7lR1CUg5M7puy1k/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/diretor-de-persona-e-metaphor-refantazio-anuncia-trabalhar-em-novo-jogo.jpeg",
+        "data": "2026-12-28T13:30:56Z"
     },
     {
-        "title": "Sabe de quem é este Hummer com dois andares e WC completo?",
-        "body": "Este é o maior Hummer de sempre, com 14 metros de comprimento e 6 de largura. Com quatro motores diesel que somam 1000 cv, este jipe é digno de um Sheik. Mais precisamente do Sheik Arco-íris.",
-        "url": "https://observador.pt/2026/12/27/sabe-de-quem-e-este-hummer-com-dois-andares-e-wc-completo/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:1504:846:nowe:162:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/12/27222020/captura-de-ecra-2026-12-27-221351.jpg",
-        "data": "2026-12-27T22:26:51Z"
+        "title": "Incubadora de Coimbra cria 920 empregos, 14 vezes a mediana europeia, e atrai quase 7 milhões em investimento",
+        "body": "O relatório anual da rede europeia EBN comparou 90 centros certificados e o Instituto Pedro Nunes não ficou abaixo da mediana em nenhum indicador de internacionalização. João Gabriel Silva, presidente da direção, diz que o modelo tem “sólido nível internacion…",
+        "url": "https://executivedigest.sapo.pt/incubadora-de-coimbra-cria-920-empregos-14-vezes-a-mediana-europeia-e-atrai-quase-7-milhoes-em-investimento/",
+        "image": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/12/incubadora-de-coimbra-cria-920-empregos-14-vezes-a-mediana-e.jpg",
+        "data": "2026-12-28T13:30:55Z"
     },
     {
-        "title": "Conheça o Fórum Econômico de Davos; Lula confirmou presença",
-        "body": "Evento reúne chefes de Estado e de governo, ministros, empresários, investidores, pesquisadores e representantes de organizações da sociedade civil",
-        "url": "https://ultimosegundo.ig.com.br/2026-12-27/conheca-o-forum-economico-de-davos--lula-confirmou-presenca.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/0h/f0/np/0hf0npzoseorvwvh5dnqttbes.jpg",
-        "data": "2026-12-27T22:25:32Z"
+        "title": "“Cuba não está sozinha”. Climáximo convoca manifestação de emergência contra ataque dos EUA",
+        "body": "O movimento Climáximo anunciou uma concentração de emergência para as 18h00 desta segunda-feira, em frente à Embaixada dos Estados Unidos, em solidariedade com o povo cubano e em protesto contra o ataque norte-americano a Havana.",
+        "url": "https://24noticias.sapo.pt/atualidade/artigos/cuba-nao-esta-sozinha-climaximo-convoca-manifestacao-de-emergencia-contra-ataque-dos-eua",
+        "image": "https://assets.daaam.app/file/45dd8ba1c86f4d9cb69dc93b9cea74e5.webp",
+        "data": "2026-12-28T13:30:39Z"
     },
     {
-        "title": "Francis Amuzu prioriza acerto com a Europa e frustra os planos do Palmeiras",
-        "body": "Antes de mais nada, Francis Amuzu não renovou contrato com o Grêmio e está próximo de encerrar ...",
-        "url": "https://rtiesporte.com.br/francis-amuzu-prioriza-acerto-com-europa/",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/1674063621-francis-amuzu-gremio-gauchao-2026.jpg",
-        "data": "2026-12-27T22:20:20Z"
+        "title": "Beach Park é condenado em mais de R$ 11 milhões por acidente em toboágua",
+        "body": "Turista sofreu lesões permanentes durante passeio com os filhos e precisou se aposentar por invalidez",
+        "url": "https://www.amodireito.com.br/2026/12/beach-park-condenado-11-milhoes-acidente-toboagua.html",
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3wzwRs-o3vEeHsTeDQ2p7X09qYDt4O1g0xUf_2Qz5g2N9Xv04ywmaxuCEvfX0-dMDCv0vevtDowSu_oOXi8j9UF6fjdPsBr9cnpGrK54WdID6Y7OMNb19rbMYUDdz_9wG3pigOY-a0Y6uug6HGsExx5ACa25VwbXt90u4eXiOQnHjw-fIi69C6_sZWqI/s1600/beach-park-condenado-11-milhoes-acidente-toboagua.webp",
+        "data": "2026-12-28T13:30:24Z"
     },
     {
-        "title": "São Paulo fecha com 3 reforços, muda perfil e busca mais peças",
-        "body": "Tricolor contratou 3 novos nomes para Guanaes iniciar trabalho no clube e ainda quer mais peças para 2027",
-        "url": "https://esporte.ig.com.br/colunas/alexandre-zanquetta/2026-12-27/sao-paulo-fecha-com-3-reforcos--muda-perfil-e-busca-mais-pecas.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/56/83/4f/56834ffcbgjwmcvxmc23oj5ej.jpg",
-        "data": "2026-12-27T22:19:38Z"
+        "title": "Al Nassr perde com o Al Wasl de Rui Vitória: Pedro Malheiro foi o único português em campo",
+        "body": "O Al Nassr terminou o ano de 2026 com uma derrota frente ao Al Wasl, orientado pelo treinador português Rui Vitória. A equipa dos Emirados Árabes Unidos venceu por 2-1, em Riade, num encontro da Liga dos Campeões Asiática disputado este domingo, 27 de dezembr…",
+        "url": "https://canalalentejo.sapo.pt/al-nassr-perde-com-o-al-wasl-de-rui-vitoria-pedro-malheiro-foi-o-unico-portugues-em-campo/",
+        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AcZ1%2BQeTW0Ccf%2BksZJulGiSMAxb%2BibUQmW%2Fd9OEeChDPpxJcAVgHUXWnADVdV4%2FczNO8CjsiB6CD3yjspCEzsD9giFL6q20NgDrnVuHW4NnklVLYh%2FpPff44GXiCShN1H",
+        "data": "2026-12-28T13:30:00Z"
     },
     {
-        "title": "Grupo 4Litro comemorou 20 anos com espectáculo repleto de humor e música",
-        "body": "Fotos do fotojornalistas Helder Santos da ASPRESS",
-        "url": "https://sapo.pt/artigo/grupo-4litro-comemorou-20-anos-com-espectaculo-repleto-de-humor-e-musica-6b3193194ecad1b7e5ad0c82",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AOWP6KG0FxLwTB5nkJGNG7yRstGlL0Mdk1DDYcsuN0C0eiyIjfafamWpC%2FP1f2QXRD%2FiLqkwBK5DUaWniehjpsZQ0UEtXpF8mWYDfhof2udisUA6s11MekkpOgrZWI3xjggXIEUJ69g3CpfdfdtdC9A%3D%3D",
-        "data": "2026-12-27T22:19:23Z"
+        "title": "Em meio a ataque dos EUA, futebol de Cuba tenta sobreviver entre dificuldades",
+        "body": "Ilha vive momento de tensão após ofensiva em Havana, enquanto esporte busca investimentos para modernizar estruturas e espaço no cenário mundial",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/em-meio-a-ataque-dos-eua--futebol-de-cuba-tenta-sobreviver-entre-dificuldades.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/51/vn/ng/51vnng0n03dos0l70ssp2am6t.jpg",
+        "data": "2026-12-28T13:29:57Z"
     },
     {
-        "title": "Montenegro celebra mil dias de Governo e garante que Portugal está “melhor”",
-        "body": "O chefe do executivo escreve que foram mil dias “a transformar Portugal”, “de firmeza, de seriedade e de justiça social”.",
-        "url": "https://sapo.pt/artigo/montenegro-celebra-mil-dias-de-governo-e-garante-que-portugal-esta-melhor-6b318f26425707e5abf041e9",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AGCulOW5IEfsq81QZKeyc%2Fb7i3JHH6e3d5AFc9f6IDViME9pQKFLu4cjGhQtzFivM8vphuTfhq4ScXTYxf1PvWpTa7beOx3BQeUe2CHXpHG3i3vtv1bB3tVi%2B0xOBk4fq",
-        "data": "2026-12-27T22:17:43Z"
+        "title": "Bahia anuncia a contratação de Wagner Leonardo, ex-Vitória e Grêmio",
+        "body": "Zagueiro que foi destaque no rival baiano e assinou com o Tricolor Aço até o final de 2028 e provocou com música a torcida do Leão.",
+        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-28/bahia-anuncia-a-contratacao-de-wagner-leonardo--ex-vitoria-e-gremio.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/67/0i/1f/670i1fw60szesqw1h844621r8.jpg",
+        "data": "2026-12-28T13:29:21Z"
     },
     {
-        "title": "Thomas Raphael, especialista em proteção contra raios recomenda tirar carregadors da tomada: \"A exigência de instalação de dispositivos de proteção contra surtos durante a construção é bastante limitada\"",
-        "body": "É tentador deixar carregadores de smartphones ou notebooks conectados permanentemente para ...",
-        "url": "https://www.xataka.com.br/informatica/thomas-raphael-especialista-em-proteca-raios-recomenda-tirar-carregadors-da-tomada-a-exigencia-instalaca-dispositivos-proteca-surtos-durante-a-construca-e-bastante-limitada",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/196020990-13662000.jpeg",
-        "data": "2026-12-27T22:17:29Z"
+        "title": "Junitec abre candidaturas para acelerar startups",
+        "body": "Durante 15 semanas, a Junitec vai dotar os universitários de mais competências para desenvolverem os seus produtos, testarem soluções com potenciais clientes, e captarem investimento.",
+        "url": "https://eco.sapo.pt/2026/12/28/junitec-abre-candidaturas-para-acelerar-startups-e-aproxima-las-de-investidores/",
+        "image": "https://eco.imgix.net/uploads/2024/12/cropped-junitec-scaled-1.jpg",
+        "data": "2026-12-28T13:28:27Z"
     },
     {
-        "title": "As notícias das 22h",
-        "body": "Declarações de Luís Montenegro quando se assinala os mil dias de governação da coligação da AD. E ainda, o vencedor das eleições presidenciais sérvias é Radomir Saicic com mais de 83% dos votos.",
-        "url": "https://observador.pt/programas/noticiario/as-noticias-das-22h-1923/",
+        "title": "Rússia comete crimes contra crianças na Ucrânia ocupada, diz relatório da ONU",
+        "body": "Comissão especial indica que autoridades usaram escolas para incentivar jovens ao alistamento no Exército",
+        "url": "https://www1.folha.uol.com.br/mundo/2026/12/russia-comete-crimes-contra-criancas-na-ucrania-ocupada-diz-relatorio-da-onu.shtml",
+        "image": "https://f.i.uol.com.br/fotografia/2026/12/27/17984085396b31895b6a748_1798408539_3x2_md.jpg",
+        "data": "2026-12-28T13:24:30Z"
+    },
+    {
+        "title": "13h. Paulo Fonseca não revela como vai jogar frente ao SLB",
+        "body": "Com o Sporting a 7 pontos do Benfica e a 10 da liderança, Paulo Fonseca garante que leões vão sempre jogar para ganhar e, por isso, considera que jogo na Luz, é tão decisivo como qualquer outro.",
+        "url": "https://observador.pt/programas/noticiario/as-noticias-das-13h-2548/",
         "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/06/15153459/770-podcast-noticiario.png",
-        "data": "2026-12-27T22:12:27Z"
+        "data": "2026-12-28T13:23:15Z"
     },
     {
-        "title": "Montenegro assinala mil dias de governação \"sem promessas desgarradas\" ou ilusões",
-        "body": "O primeiro-ministro português, Luís Montenegro, assinalou hoje mil dias de governação \"sem promessas desgarradas e sem ilusões\", rejeitando \"cálculos de circunstância\".",
-        "url": "https://sapo.pt/artigo/montenegro-assinala-mil-dias-de-governacao-sem-promessas-desgarradas-ou-ilusoes-6b317c428a37cc8e257a7750",
-        "image": "https://thumbs.web.sapo.io/?H=627&W=1200&epic=V2%3AqtUnZeJIYjypbBRMD5lcMMMGgycbstm99E2jp6%2BUkhpPDQ6mdRF6h68iHFdqLLFJYz7YmWVQZhv9BuXGMkSR8zGl6F9y2gNmTXOEndVmADlPSEm8GX42NHqEuzhDjr0AzG%2BZ6siY353pFT4YSItnZrDCAuk0V2sjoDE5kMEWi7LU2SXIt4yu%2BAgKpOKIPnu6",
-        "data": "2026-12-27T22:08:43Z"
+        "title": "Ataque EUA a Cuba. Que posição deve ter a União Europeia?",
+        "body": "O eurodeputado João Oliveira (PCP) e a antiga eurodeputada Ana Miguel dos Santos (PSD) analisam o ataque norte-americano a Cuba, e a posição da União Europeia e respetivos Estados-membros.",
+        "url": "https://observador.pt/programas/explicador/ataque-eua-a-cuba-que-posicao-deve-ter-a-uniao-europeia/",
+        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2019/09/24112758/770-podcast-explicador.png",
+        "data": "2026-12-28T13:23:13Z"
     },
     {
-        "title": "Torneio que distribui R$ 76 milhões terá Zverev x Djoko e Alcaraz x Musetti",
-        "body": "O Six Kings Slam está com as semifinais definidas: Alexander Zverev, atual número 1 do mundo, vai enfrentar Novak Djokovic, enquanto Lorenzo Musetti vai ter pela frente Carlos Alcaraz no torneio de exibição que distribui cerca de R$ 76 milhões em premi",
-        "url": "https://www.uol.com.br/esporte/ultimas-noticias/2026/12/27/six-kings-slam-tem-semis-definidas-veja-adversarios-de-djokovic-e-alcaraz.ghtm",
-        "image": "https://conteudo.imguol.com.br/c/esporte/85/2026/12/27/alexander-zverev-em-treino-antes-do-six-kings-slam-na-arabia-saudita-1798404626807_v2_4x3.jpg",
-        "data": "2026-12-27T22:07:04Z"
+        "title": "Cantor Guilherme, da dupla com Santiago, é atacado por escorpião em GO",
+        "body": "Cantor sertanejo foi picado por um escorpião enquanto tomava banho e precisou receber atendimento médico em Santa Cruz de Goiás",
+        "url": "https://www.metropoles.com/distrito-federal/entorno/cantor-guilherme-da-dupla-com-santiago-e-atacado-por-escorpiao-em-go",
+        "image": "https://i.metroimg.com/qDzCceAZaRld0nbIg11nhayA-j_zXmU9TPxLgJXnipA/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/cantor-sertanejo-guilherme.jpg",
+        "data": "2026-12-28T13:23:02Z"
     },
     {
-        "title": "Novos caminhos: 5 signos que poderão mudar de vida em 2027",
-        "body": "Segundo a astrologia, o novo ano promete movimentar diferentes áreas da vida, favorecendo o autoconhecimento, a independência e a renovação",
-        "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/novos-caminhos-5-signos-que-poderao-mudar-de-vida-em-2027,f12cf065b2c0cb0f8e241f2d6a72ae64lvgzfebo.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/773102180-capa-bons-fluidos-2026-12-27t140554730.jpg",
-        "data": "2026-12-27T22:06:42Z"
+        "title": "'É absurdo pensar que Cuba poderia atacar os EUA', diz Celso Amorim",
+        "body": "Amorim afirmou que a condenação brasileira à ação é \"total\" e que o ataque pode ter consequências. 'Esse ataque apenas agrava os problemas humanitários do povo cubano.'",
+        "url": "https://www.bbc.com/portuguese/articles/cwz00l50lkdlo",
+        "image": "https://ichef.bbci.co.uk/news/1024/branded_portuguese/feba/live/a10fe810-02bf-11f2-8f7a-674c63c71558.jpg",
+        "data": "2026-12-28T13:22:57Z"
     },
     {
-        "title": "Descubra o destino de férias mais caro do mundo; viagem custa R$ 153 mil",
-        "body": "Uma viagem para o destino pode custar, em média, US$ 27.195, o equivalente a R$ 153 mil. Países da África compõem a lista",
-        "url": "https://www.metropoles.com/colunas/claudia-meireles/descubra-o-destino-de-ferias-mais-caro-do-mundo-viagem-custa-r-153-mil",
-        "image": "https://i.metroimg.com/acXe1fd9d5saFjLn-OQA0Drnom20-2PCKoCxBOX9IUc/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/antartica.jpg",
-        "data": "2026-12-27T22:06:05Z"
+        "title": "Presidente de Cuba desafiou os EUA e chamou cobarde a Trump?",
+        "body": "Vídeos partilhados nas redes mostram Díaz-Canel a desafiar um agente desconhecido, a quem chama de cobarde, a ir a Havana sem demora. As imagens são falsas e manipulam clipes de um discurso de Maduro.",
+        "url": "https://observador.pt/factchecks/fact-check-presidente-de-cuba-desafiou-as-forcas-militares-norte-americanas-a-entrar-em-havana-e-chamou-cobarde-a-donald-trump/",
+        "image": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2020/01/09142359/fact_check-errado.png",
+        "data": "2026-12-28T13:21:52Z"
     },
     {
-        "title": "Lula termina 3º mandato com apenas 11 ministros da equipe original",
-        "body": "Lula promoveu 15 trocas de ministros até o início de 2026, e mais 17 no início da corrida eleitoral, totalizando 32 mudanças",
-        "url": "https://www.metropoles.com/brasil/lula-termina-3o-mandato-com-apenas-11-ministros-da-equipe-original",
-        "image": "https://i.metroimg.com/gh4IYNGekEVjmDE4jwa2tfWM8jOcDPpwFvJVJxmj8lU/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/52600724922-86fffef909-o.jpg",
-        "data": "2026-12-27T22:03:09Z"
+        "title": "Hora de dar um upgrade no armazenamento: SSDs NVMe Gen4 em promoção na Amazon",
+        "body": "Se você está pensando em acelerar o computador ou simplesmente precisa de mais espaço para jogos, aplicativos e arquivos, este é um bom momento para agir. Reunimos três opções de SSDs NVMe Gen4 que estão em destaque na Amazon — modelos das linhas WD Green SN3…",
+        "url": "https://olhardigital.com.br/2026/12/28/reviews/hora-de-dar-um-upgrade-no-armazenamento-ssds-nvme-gen4-em-promocao-na-amazon-26/",
+        "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/hero-ssds-e-armazenamento-28.jpg",
+        "data": "2026-12-28T13:20:00Z"
     },
     {
-        "title": "Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda",
-        "body": "Incentivo fiscal termina em 31 de dezembro, enquanto entrada em vigor do Imposto Seletivo foi adiada para março\nThe post Onix, Polo e Kwid podem perder IPI zero em janeiro; entenda appeared first on InfoMoney.",
-        "url": "https://www.infomoney.com.br/brasil/onix-polo-e-kwid-podem-perder-ipi-zero-em-janeiro-entenda/",
-        "image": "https://www.infomoney.com.br/wp-content/uploads/2020/08/chevrolet-onix-joy-preto.png?fit=1013%2C614&quality=70&strip=all",
-        "data": "2026-12-27T22:03:00Z"
+        "title": "Para a T.Rowe Price, real deve se desvalorizar diante de combinação de cortes na Selic e alta de juros do Fed",
+        "body": "A perspectiva de uma redução dos juros no Brasil em meio à continuidade do aperto monetário nos Estados Unidos pode enfraquecer um dos principais pilares de sustentação do real em 2027. E, em um ambiente de menor dinamismo da economia brasileira e de força do…",
+        "url": "https://valor.globo.com/financas/noticia/2026/12/28/para-a-trowe-price-real-deve-se-desvalorizar-diante-de-combinao-de-cortes-na-selic-e-alta-de-juros-do-fed.ghtml",
+        "image": "https://s2-valor.glbimg.com/s-E4Xo_8_-wlME_st34Z6vQ7j5s=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/m/B/XTxoUNTta8xsdeqlyVDg/trowe.png",
+        "data": "2026-12-28T13:19:59Z"
     },
     {
-        "title": "A atribulada vida política de Cristina Rodrigues",
-        "body": "Foi do PAN, é deputada do Chega, onde nunca deixou de ter muitos críticos. Mas mantém o mais importante: a confiança de Ventura. A saída de Bruno Nunes voltou a expor o poder de Cristina no partido.",
-        "url": "https://observador.pt/especiais/do-pan-ao-chega-das-criticas-ao-poder-a-atribulada-vida-politica-de-cristina-rodrigues/",
-        "image": "https://bordalo.observador.pt/v2/rs:fill:900/c:4096:2299:nowe:0:98/q:70/f:webp/plain/https://s3.observador.pt/wp-content/uploads/2026/09/08114911/ilacerda-luis-neves-comissao-parlamentar-35-scaled.jpg",
-        "data": "2026-12-27T22:02:11Z"
+        "title": "Lula reúne-se com Audo Faleiro e Amorim para discutir crise em Cuba após ataque dos EUA",
+        "body": "O presidente Luiz Inácio Lula da Silva está reunido na manhã desta segunda-feira (28) com os embaixadores Audo Araújo Faleiro, futuro ministro das Relações Exteriores, e Celso Amorim, assessor-chefe da Assessoria Especial da Presidência, para discutir a crise…",
+        "url": "https://valor.globo.com/brasil/noticia/2026/12/28/lula-reune-se-com-audo-faleiro-e-amorim-para-discutir-crise-em-cuba-apos-ataque-dos-eua.ghtml",
+        "image": "https://s2-valor.glbimg.com/I8Enz7Cf7WIhLNZ_mOfX0Q4f_r0=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/l/o/GTAX0DT4eXryHZCZwQzQ/foto23pol-101-lulatse-a15.jpg",
+        "data": "2026-12-28T13:18:34Z"
     },
     {
-        "title": "Revista Internacional de Vitimologia debate justiça climática e direitos de atingidos por desastres ambientais",
-        "body": "Publicação do Instituto Brasileiro de Atenção e Proteção Integral à Vítima (Pró-Vítima) e do Instituto \"Paulo Kobayashi\" já está disponível em cinco idiomas; facilitadores restaurativos formados pelo projeto FortaleSer e pesquisadores assinam artigos científi…",
-        "url": "https://www.terra.com.br/noticias/revista-internacional-de-vitimologia-debate-justica-climatica-e-direitos-de-atingidos-por-desastres-ambientais,5e065b2996aba8708c89e6389e4961894f00njro.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/930291350-revista-internacional-de-vitimologia-debate-justica-climatica-e-direitos-de-atingidos-por-desastres-ambientais.jpg",
-        "data": "2026-12-27T22:00:02Z"
+        "title": "Data da festa do Natal tem origens pagãs",
+        "body": "Tradição de se festejar o Natal em dezembro foi estabelecida só no século 4º.",
+        "url": "https://ultimosegundo.ig.com.br/agencias/dw/2026-12-28/data-da-festa-do-natal-tem-origens-pagas.html",
+        "image": "https://i0.statig.com.br/bancodeimagens/dl/k9/3a/dlk93akyppyp2qq4sisll5j2r.jpg",
+        "data": "2026-12-28T13:18:12Z"
     },
     {
-        "title": "Trump anuncia que não assinará lei sobre exportação de chips de IA e critica impactos na relação com a China",
-        "body": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026\nYves Herman/REUTERS\nO presidente dos Estados Unidos, Donald Trump, anunciou neste domingo (27) que não assinará a Lei de Modernização dos Co…",
-        "url": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
-        "image": "https://s2-g1.glbimg.com/8wIyH2UelhmmBA-xMZ8Pt1TL2hg=/1203x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/S/H9HeMFRKA0tvXVqBkzTw/e8f70480-ee90-11f1-99a1-253766e7ad8b.jpg",
-        "data": "2026-12-27T21:56:15Z"
+        "title": "Toda Nudez Será Castigada? No PL 2338, depende do artigo",
+        "body": "Marco da IA proíbe imagens sexualizadas de terceiros no art. 5º, mas o art. 29 cria regras para gerar esse tipo de conteúdo sem mencionar co",
+        "url": "https://www.metropoles.com/colunas/matheus-leitao/toda-nudez-sera-castigada-no-pl-2338-depende-do-artigo",
+        "image": "https://i.metroimg.com/ypGdedR90E5WADFQhOFi7JP3ADRdlx9nsWaGh-LBh2w/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/Nelson-Rodrigues.jpeg",
+        "data": "2026-12-28T13:16:45Z"
     },
     {
-        "title": "Laudo aponta morte de jogador galês de 27 anos por excesso de álcool",
-        "body": "Familiares ouviram o atleta roncar alto durante a noite, horas antes de ele ser encontrado sem vida, conforme relato divulgado neste domingo (27",
-        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-27/laudo-aponta-morte-de-jogador-gales-de-27-anos-por-excesso-de-alcool.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/8m/1e/7v/8m1e7vjagrwcshej5v7srx5ck.jpg",
-        "data": "2026-12-27T21:55:10Z"
+        "title": "Manter um carro elétrico é mais barato do que um a combustão? Veja o que pesa no bolso",
+        "body": "Economia com energia e revisões contrasta com custos de instalação de carregadores, pneus e eventual reparo da bateria",
+        "url": "https://www.terra.com.br/noticias/manter-um-carro-eletrico-e-mais-barato-do-que-um-a-combustao-veja-o-que-pesa-no-bolso,c31ee709de7f485b79f0ce50993c78e7onpsu9kf.html",
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/1642295260-k3wkqe76ojpqhodjvosvox3yya.jpg",
+        "data": "2026-12-28T13:16:16Z"
     },
     {
-        "title": "Atleta do futebol de areia que estava presa na Rússia já atuou no campo",
-        "body": "De volta ao Brasil, Lelê Villar teve experiência no futebol de campo pelo Sports Village Mezaparks, da Letônia",
-        "url": "https://esporte.ig.com.br/parceiros/jogada10/2026-12-27/atleta-do-futebol-de-areia-que-estava-presa-na-russia-ja-atuou-no-campo.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/4p/7m/vo/4p7mvoyeggqlzd286jbm1ibye.jpg",
-        "data": "2026-12-27T21:54:55Z"
+        "title": "Alcaraz revela obsessão para completar a vitoriosa carreira no tênis: 'O ouro olímpico'",
+        "body": "Carlos Alcaraz não esconde que em 2027 suas grandes metas são ganhar os Grand Slams, a começar ...",
+        "url": "https://www.terra.com.br/esportes/tenis/alcaraz-revela-obsessao-para-completar-a-vitoriosa-carreira-no-tenis-o-ouro-olimpico,2ebb649829cfa60952100e06faa6099e3vcj9q56.html",
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/28/1088139299-lw6kq2k7qbbvhlof2ufzpwxig4.jpg",
+        "data": "2026-12-28T13:16:13Z"
     },
     {
-        "title": "Cuba: Havana agradece solidariedade internacional e defende relação de “respeito” com EUA",
-        "body": "O Presidente cubano, Miguel Díaz-Canel, agradeceu hoje a solidariedade internacional perante as ameaças de uma intervenção militar dos Estados Unidos (EUA) e reiterou a disponibilidade de Havana para manter uma relação de \"benefício e respeito mútuos\" com Was…",
-        "url": "https://executivedigest.sapo.pt/cuba-havana-agradece-solidariedade-internacional-e-defende-relacao-de-respeito-com-eua/",
-        "image": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/11/generica-lusa-claro-conflitos-guerra-02.jpg",
-        "data": "2026-12-27T21:53:44Z"
+        "title": "GWM Poer P30 tem descontos de até R$ 15 mil para CNPJ e parte de R$ 196.800",
+        "body": "Picape média com motor turbodiesel de 184 cv e tração 4x4 oferece quatro configurações nas vendas diretas em dezembro de 2026",
+        "url": "https://www.terra.com.br/mobilidade/gwm-poer-p30-tem-descontos-de-ate-r-15-mil-para-cnpj-e-parte-de-r-196800,11f1865de61bb90b954d67ebbce82bbfxrquuzz1.html",
+        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/08/21/gwm-poer-p30-pro-uv6cdvv7b5tk.png",
+        "data": "2026-12-28T13:15:16Z"
     },
     {
-        "title": "Recife recebe tecnologia de recarga elétrica de nove minutos: entenda a engenharia da BYD",
-        "body": "Grupo Parvi traz o Flash Charging à Denza Recife, em Pernambuco, com potência de até 1.500 kW e baterias Blade de segunda geração desenvolvidas para aceitar recargas ultrarrápidas.",
-        "url": "https://www.terra.com.br/mobilidade/recife-recebe-tecnologia-de-recarga-eletrica-de-nove-minutos-entenda-a-engenharia-da-byd,d5c041b5d3bcac488b5892bfb44a8cefjbf81uey.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/1820775241-denza-recife.jpg",
-        "data": "2026-12-27T21:53:36Z"
+        "title": "‘TV estatal só passa novela brasileira’: cubanos relatam tensão e falta de notícias após ataque",
+        "body": "Bombardeio dos EUA a porto de Havana gera incerteza, embora Trump descarte novas ofensivas no momento",
+        "url": "https://veja.abril.com.br/mundo/tv-estatal-so-passa-novela-brasileira-cubanos-relatam-tensao-e-falta-de-noticias-apos-ataque/",
+        "image": "https://veja.abril.com.br/wp-content/uploads/2026/12/cuba-apos-ataque-foto.jpeg?crop=1&resize=1212,909",
+        "data": "2026-12-28T13:14:46Z"
     },
     {
-        "title": "Três cidades que eram atendidas pela Voepass terão voos em 2027",
-        "body": "Novas rotas serão operadas pela Latam em jatos da Embraer 195- E2",
-        "url": "https://turismo.ig.com.br/colunas/celso-martins/2026-12-27/tres-cidades-que-eram-atendidas-pela-voepass-terao-voos-em-2027.html",
-        "image": "https://i0.statig.com.br/bancodeimagens/9e/sc/cp/9esccp1p3og0arqawn5n2g2vi.jpg",
-        "data": "2026-12-27T21:52:24Z"
+        "title": "Em Miami, cubanos comemoram com festa e buzinaço ataque dos EUA à ilha",
+        "body": "Moradores de origem cubana se reuniram em frente a restaurante tradicional da comunidade em apoio à ofensiva dos EUA",
+        "url": "https://www.metropoles.com/mundo/em-miami-cubanos-comemoram-com-festa-e-buzinaco-ataque-dos-eua-a-ilha",
+        "image": "https://i.metroimg.com/w_Xr8LUBjmRyJgk3lNp23LE3TRfFcF3aN85fyyACNgo/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/cubanos-miami-1200x800-1.jpg",
+        "data": "2026-12-28T13:14:01Z"
     },
     {
-        "title": "Após três temporadas, Bruno Henrique se despede do Internacional: \"Gratidão\"",
-        "body": "Depois de atuar por três anos e meio com a camisa do Internacional, o volante Bruno Henrique ...",
-        "url": "https://www.terra.com.br/esportes/internacional/apos-tres-temporadas-bruno-henrique-se-despede-do-internacional-gratidao,ffffa2e8d4550107440bbaa6413fad28hra7mz1e.html",
-        "image": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/27/1044799735-54470079289a8ceb00470oeasy-resizecom-610x400.jpg",
-        "data": "2026-12-27T21:51:55Z"
-    },
-    {
-        "title": "Hezbollah alerta para \"consequências graves\" após Israel matar comandante",
-        "body": "Hezbollah alerta para retaliação e afirma que morte de comandante pode gerar escalada de guerra na região do Oriente Médio",
-        "url": "https://www.metropoles.com/mundo/hezbollah-alerta-para-consequencias-graves-apos-israel-matar-comandante",
-        "image": "https://i.metroimg.com/oIYx9AYOJPP2i7kPmdfSbNpwoNA3eMRS8X7sHMq06HQ/rs:fill:1200:675:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/comandante-hezbollah-bilal-abu-issa.jpg",
-        "data": "2026-12-27T21:51:52Z"
+        "title": "O que se sabe sobre o ataque militar dos EUA a Cuba",
+        "body": "Autoridades americanas haviam afirmado, nos últimos dias, que estavam intensificando os preparativos para realizar ataques militares ou operações secretas em Cuba\nThe post O que se sabe sobre o ataque militar dos EUA a Cuba appeared first on InfoMoney.",
+        "url": "https://www.infomoney.com.br/business/global/o-que-se-sabe-sobre-o-ataque-militar-dos-eua-a-cuba/",
+        "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-28T115903Z_760174627_RC2ZGPAC94XY_RTRMADP_3_CUBA-CRISIS-PORT-SMOKE.jpg",
+        "data": "2026-12-28T13:13:08Z"
     }
 ]
